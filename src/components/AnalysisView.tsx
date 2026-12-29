@@ -23,26 +23,28 @@ function CoverageChart({ rows, before, patch }: { rows: CountryCoverage[]; befor
   const pct = (n: number | null) => (n === null ? "–" : `${Math.round(n * 100)}%`);
   const simulated = rows.some((r) => citedShare(before.get(r.country.iso3)!) !== citedShare(r));
   const lost = (r: CountryCoverage) => !r.suppliers.length && !!before.get(r.country.iso3)!.suppliers.length;
+  // Três motivos diferentes para não haver fornecedor: a simulação, o filtro ou falta de fonte.
+  const why = (r: CountryCoverage, short?: boolean): Key => (lost(r) ? (short ? "lostShort" : "lostSupplier") : r.country.supplied_by_institution_ids.length ? "filteredOut" : short ? "unknownShort" : "noSupplierKnown");
   const tip = (r: CountryCoverage) => <>
     <strong className="block">{name(r.country)}</strong>
     {r.suppliers.length ? <>
       <ul className="mt-1 space-y-0.5">{TIERS.map((k) => <li key={k} className="flex items-baseline gap-2"><Swatch tier={k} /><b className="w-6 text-right tabular-nums">{r.species[k].length}</b><span className="text-muted">{t(TIER_KEY[k])}</span></li>)}</ul>
       {r.species.gap.length > 0 && <p className="mt-1.5 text-xs">{t("gapGenera")} <Sp>{[...new Set(r.species.gap.map(genusOf))].join(", ")}</Sp></p>}
-    </> : <p className="mt-1">{t(lost(r) ? "lostSupplier" : "noSupplierKnown")}</p>}
+    </> : <p className="mt-1">{t(why(r))}</p>}
   </>;
   return <>
     <ul className="mb-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">{TIERS.map((k) => <li key={k} className="flex items-center gap-1.5"><Swatch tier={k} />{t(TIER_KEY[k])}</li>)}{simulated && <li className="flex items-center gap-1.5"><span className="h-3.5 w-[3px] rounded bg-ink" aria-hidden />{t("beforeSim")}</li>}</ul>
     <div className="cov-row text-xs text-muted" aria-hidden><span /><span className="flex justify-between"><span>0%</span><span>50%</span><span>100%</span></span><span className="text-right">{t("citedShort")}</span></div>
     <ul>{rows.map((r) => {
       const was = before.get(r.country.iso3)!, share = citedShare(r), old = citedShare(was), changed = old !== share;
-      const summary = r.suppliers.length ? TIERS.map((k) => `${t(TIER_KEY[k])}: ${r.species[k].length}`).join("; ") : t(lost(r) ? "lostSupplier" : "noSupplierKnown");
+      const summary = r.suppliers.length ? TIERS.map((k) => `${t(TIER_KEY[k])}: ${r.species[k].length}`).join("; ") : t(why(r));
       return (
         <li key={r.country.iso3}>
           <button type="button" className="cov-row w-full rounded py-1 text-left text-sm hover:bg-hover" aria-label={`${name(r.country)}. ${t("nSpecies", { n: r.total })}. ${summary}`} {...bind(tip(r))} onClick={() => { hide(); patch({ selection: { type: "country", id: r.country.iso3 } }); }}>
             <span className={`truncate ${changed ? "font-semibold" : ""}`}>{name(r.country)} <span className="font-normal text-muted">{r.total}</span></span>
             <span className="cov-plot">
               {r.suppliers.length ? TIERS.map((k) => r.species[k].length > 0 && <span key={k} className={`tier tier-${k}`} style={{ flexGrow: r.species[k].length }} />)
-                : <span className={`cov-none ${lost(r) ? "cov-lost" : ""}`}>{t(lost(r) ? "lostShort" : "unknownShort")}</span>}
+                : <span className={`cov-none ${lost(r) ? "cov-lost" : ""}`}>{t(why(r, true))}</span>}
               {changed && old !== null && share !== null && <span className="cov-before" style={{ left: `${old * 100}%` }} />}
             </span>
             <span className={`text-right tabular-nums ${changed ? "font-semibold" : ""}`}>{pct(share)}</span>

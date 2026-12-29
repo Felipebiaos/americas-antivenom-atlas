@@ -21,7 +21,8 @@ const BASE: Record<Exclude<Metric, "autonomy">, [string, Key][]> = {
 export function metricLegend(metric: Metric, fills: Map<string, Fill>): [string, Key][] {
   if (metric === "autonomy") return [];
   const alerts = [...new Set([...fills.values()].filter((f) => f.key === "alert").map((f) => f.label))];
-  return [...alerts.map((l): [string, Key] => ["alert", l]), ...BASE[metric]];
+  const filtered = [...fills.values()].some((f) => f.label === "filteredOut");
+  return [...alerts.map((l): [string, Key] => ["alert", l]), ...BASE[metric].map(([k, l]): [string, Key] => [k, k === "unknown" && filtered ? "filteredOut" : l])];
 }
 
 export function mapFills(atlas: Atlas, metric: Metric, scope: Scope, baseline: Scope): Map<string, Fill> {
@@ -29,7 +30,7 @@ export function mapFills(atlas: Atlas, metric: Metric, scope: Scope, baseline: S
     if (metric === "autonomy" || !c.medically_important_species.length) return [c.iso3, { key: c.autonomy_status, label: c.autonomy_status }];
     const r = countryCoverage(atlas, c, scope), share = citedShare(r), n = r.suppliers.length;
     if (!n && countryCoverage(atlas, c, baseline).suppliers.length) return [c.iso3, { key: "alert", label: "lostShort" }];
-    if (!n) return [c.iso3, { key: "unknown", label: "noneKnown" }];
+    if (!n) return [c.iso3, { key: "unknown", label: c.supplied_by_institution_ids.length ? "filteredOut" : "noneKnown" }];
     if (metric === "suppliers") return [c.iso3, n === 1 ? { key: "low", label: "sup_1" } : n === 2 ? { key: "mid", label: "sup_2" } : { key: "high", label: "sup_3" }];
     if (share === null) return [c.iso3, { key: "no_medically_important_snakes", label: "notApplicable" }];
     return [c.iso3, share === 0 ? { key: "alert", label: "cited_none" } : share <= 1 / 3 ? { key: "low", label: "cited_low" } : share <= 2 / 3 ? { key: "mid", label: "cited_mid" } : { key: "high", label: "cited_high" }];
