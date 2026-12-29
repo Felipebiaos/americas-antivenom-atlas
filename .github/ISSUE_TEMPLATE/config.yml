@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Informação que pode causar dano
+    url: https://github.com/Felipebiaos/americas-antivenom-atlas/security/advisories/new
+    about: Avise em particular.

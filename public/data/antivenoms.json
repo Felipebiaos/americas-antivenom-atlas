@@ -1,0 +1,2157 @@
+[
+  {
+    "id": "br-butantan-sab",
+    "institution_id": "br-butantan",
+    "commercial_name": "Soro antibotrópico (pentavalente)",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": true,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops"
+    ],
+    "immunizing_pool": [
+      "Bothrops jararaca",
+      "Bothrops alternatus",
+      "Bothrops jararacussu",
+      "Bothrops moojeni",
+      "Bothrops neuwiedi"
+    ],
+    "pool_basis": "package_insert",
+    "paraspecific_coverage": [
+      {
+        "species": "Bothrops atrox",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops bilineatus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops brazili",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops diporus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops leucurus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops mattogrossensis",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops pubescens",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops taeniatus",
+        "evidence_level": "manufacturer_claim"
+      }
+    ],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": "https://butantan.gov.br/assets/arquivos/soros-e-vacinas/2024/Bula%20Profissional%20da%20Sa%C3%BAde%20Soro%20Antibotr%C3%B3pico.pdf",
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": {
+      "pt": "Mistura de imunização: 50% B. jararaca e 12,5% de cada uma das outras quatro espécies.",
+      "en": "Immunising mix: 50% B. jararaca and 12.5% of each of the other four species."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://butantan.gov.br/assets/arquivos/soros-e-vacinas/2024/Bula%20Profissional%20da%20Sa%C3%BAde%20Soro%20Antibotr%C3%B3pico.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "br-butantan-sabl",
+    "institution_id": "br-butantan",
+    "commercial_name": "Soro antibotrópico (pentavalente) e antilaquético",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": true,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Lachesis"
+    ],
+    "immunizing_pool": [
+      "Bothrops jararaca",
+      "Bothrops alternatus",
+      "Bothrops jararacussu",
+      "Bothrops moojeni",
+      "Bothrops neuwiedi",
+      "Lachesis muta"
+    ],
+    "pool_basis": "package_insert",
+    "paraspecific_coverage": [
+      {
+        "species": "Bothrops atrox",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops bilineatus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops brazili",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops diporus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops leucurus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops mattogrossensis",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops pubescens",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops taeniatus",
+        "evidence_level": "manufacturer_claim"
+      }
+    ],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": "https://butantan.gov.br/assets/arquivos/soros-e-vacinas/2024/Bula%20Profissional%20da%20Sa%C3%BAde%20Soro%20Antibotr%C3%B3pico%20e%20Antilaqu%C3%A9tico.pdf",
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://butantan.gov.br/assets/arquivos/soros-e-vacinas/2024/Bula%20Profissional%20da%20Sa%C3%BAde%20Soro%20Antibotr%C3%B3pico%20e%20Antilaqu%C3%A9tico.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "br-butantan-sabc",
+    "institution_id": "br-butantan",
+    "commercial_name": "Soro antibotrópico (pentavalente) e anticrotálico",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": true,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Crotalus"
+    ],
+    "immunizing_pool": [
+      "Bothrops jararaca",
+      "Bothrops alternatus",
+      "Bothrops jararacussu",
+      "Bothrops moojeni",
+      "Bothrops neuwiedi",
+      "Crotalus durissus"
+    ],
+    "pool_basis": "package_insert",
+    "paraspecific_coverage": [
+      {
+        "species": "Bothrops atrox",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops bilineatus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops brazili",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops diporus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops leucurus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops mattogrossensis",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops oligobalius",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops pubescens",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops taeniatus",
+        "evidence_level": "manufacturer_claim"
+      }
+    ],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": "https://butantan.gov.br/assets/arquivos/soros-e-vacinas/2024/Bula%20Profissional%20da%20Sa%C3%BAde%20Soro%20Antibotr%C3%B3pico%20e%20Anticrot%C3%A1lico.pdf",
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://butantan.gov.br/assets/arquivos/soros-e-vacinas/2024/Bula%20Profissional%20da%20Sa%C3%BAde%20Soro%20Antibotr%C3%B3pico%20e%20Anticrot%C3%A1lico.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "br-butantan-sac",
+    "institution_id": "br-butantan",
+    "commercial_name": "Soro anticrotálico",
+    "valency": "monovalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": true,
+    "host_animal": "equine",
+    "target_genera": [
+      "Crotalus"
+    ],
+    "immunizing_pool": [
+      "Crotalus durissus"
+    ],
+    "pool_basis": "package_insert",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": "https://butantan.gov.br/assets/arquivos/soros-e-vacinas/2024/Bula%20Profissional%20da%20Sa%C3%BAde%20Soro%20Anticrot%C3%A1lico.pdf",
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://butantan.gov.br/assets/arquivos/soros-e-vacinas/2024/Bula%20Profissional%20da%20Sa%C3%BAde%20Soro%20Anticrot%C3%A1lico.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "br-butantan-sae",
+    "institution_id": "br-butantan",
+    "commercial_name": "Soro antielapídico (bivalente)",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": true,
+    "host_animal": "equine",
+    "target_genera": [
+      "Micrurus"
+    ],
+    "immunizing_pool": [
+      "Micrurus frontalis",
+      "Micrurus corallinus"
+    ],
+    "pool_basis": "package_insert",
+    "paraspecific_coverage": [
+      {
+        "species": "Micrurus lemniscatus",
+        "evidence_level": "manufacturer_claim"
+      }
+    ],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": "https://butantan.gov.br/assets/arquivos/soros-e-vacinas/2024/Bula%20Profissional%20da%20Sa%C3%BAde%20Soro%20Antielap%C3%ADdico.pdf",
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://butantan.gov.br/assets/arquivos/soros-e-vacinas/2024/Bula%20Profissional%20da%20Sa%C3%BAde%20Soro%20Antielap%C3%ADdico.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "br-ivb-sab",
+    "institution_id": "br-ivb",
+    "commercial_name": "Soro antibotrópico IVB",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops"
+    ],
+    "immunizing_pool": [
+      "Bothrops jararaca",
+      "Bothrops alternatus",
+      "Bothrops jararacussu",
+      "Bothrops moojeni",
+      "Bothrops neuwiedi"
+    ],
+    "pool_basis": "paho_lab_survey",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/09-visita_ivb-directoriaindustrial_camilacosta.pdf",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "br-ivb-sac",
+    "institution_id": "br-ivb",
+    "commercial_name": "Soro anticrotálico IVB",
+    "valency": "monovalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Crotalus"
+    ],
+    "immunizing_pool": [
+      "Crotalus durissus"
+    ],
+    "pool_basis": "paho_lab_survey",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": null,
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/09-visita_ivb-directoriaindustrial_camilacosta.pdf"
+    ]
+  },
+  {
+    "id": "br-ivb-sabc",
+    "institution_id": "br-ivb",
+    "commercial_name": "Soro antibotrópico-crotálico IVB",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Crotalus"
+    ],
+    "immunizing_pool": [
+      "Bothrops jararaca",
+      "Bothrops alternatus",
+      "Bothrops jararacussu",
+      "Bothrops moojeni",
+      "Bothrops neuwiedi",
+      "Crotalus durissus"
+    ],
+    "pool_basis": "paho_lab_survey",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": null,
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/09-visita_ivb-directoriaindustrial_camilacosta.pdf"
+    ]
+  },
+  {
+    "id": "br-ivb-sabl",
+    "institution_id": "br-ivb",
+    "commercial_name": "Soro antibotrópico-laquético IVB",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Lachesis"
+    ],
+    "immunizing_pool": [],
+    "pool_basis": "not_confirmed",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": null,
+    "notes": {
+      "pt": "Consta do portfólio de 2025–2026 do IVB, mas não achamos fonte com o pool de imunização.",
+      "en": "Listed in IVB's 2025–2026 portfolio, but we found no source stating the immunising pool."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://atribunarj.com.br/materia/instituto-vital-brazil-retoma-producao-de-soros-e-fabrica-150-mil-ampolas",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/09-visita_ivb-directoriaindustrial_camilacosta.pdf"
+    ]
+  },
+  {
+    "id": "br-funed-sab",
+    "institution_id": "br-funed",
+    "commercial_name": "Soro antibotrópico (pentavalente) Funed",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops"
+    ],
+    "immunizing_pool": [
+      "Bothrops jararaca",
+      "Bothrops alternatus",
+      "Bothrops jararacussu",
+      "Bothrops moojeni",
+      "Bothrops neuwiedi"
+    ],
+    "pool_basis": "paho_lab_survey",
+    "paraspecific_coverage": [
+      {
+        "species": "Bothrops atrox",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops barnetti",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops brazili",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops pictus",
+        "evidence_level": "manufacturer_claim"
+      }
+    ],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": {
+      "pt": "Único antiofídico da Funed com lote confirmado desde a retomada de 2025.",
+      "en": "The only Funed snake antivenom with a confirmed batch since the 2025 restart."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.funed.mg.gov.br/2026/12/destaque/nota-oficial/",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "br-funed-sac",
+    "institution_id": "br-funed",
+    "commercial_name": "Soro anticrotálico Funed",
+    "valency": "monovalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Crotalus"
+    ],
+    "immunizing_pool": [
+      "Crotalus durissus"
+    ],
+    "pool_basis": "paho_lab_survey",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "br-funed-sabc",
+    "institution_id": "br-funed",
+    "commercial_name": "Soro antibotrópico-crotálico Funed",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Crotalus"
+    ],
+    "immunizing_pool": [
+      "Bothrops jararaca",
+      "Bothrops alternatus",
+      "Bothrops jararacussu",
+      "Bothrops moojeni",
+      "Bothrops neuwiedi",
+      "Crotalus durissus"
+    ],
+    "pool_basis": "paho_lab_survey",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "br-funed-sabl",
+    "institution_id": "br-funed",
+    "commercial_name": "Soro antibotrópico-laquético Funed",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Lachesis"
+    ],
+    "immunizing_pool": [
+      "Bothrops jararaca",
+      "Bothrops alternatus",
+      "Bothrops jararacussu",
+      "Bothrops moojeni",
+      "Bothrops neuwiedi",
+      "Lachesis muta"
+    ],
+    "pool_basis": "paho_lab_survey",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "br-funed-sae",
+    "institution_id": "br-funed",
+    "commercial_name": "Soro antielapídico bivalente Funed",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Micrurus"
+    ],
+    "immunizing_pool": [
+      "Micrurus frontalis",
+      "Micrurus corallinus"
+    ],
+    "pool_basis": "paho_lab_survey",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "br-cppi-sab",
+    "institution_id": "br-cppi",
+    "commercial_name": "Soro antibotrópico CPPI",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops"
+    ],
+    "immunizing_pool": [
+      "Bothrops jararaca",
+      "Bothrops alternatus",
+      "Bothrops jararacussu",
+      "Bothrops moojeni",
+      "Bothrops neuwiedi"
+    ],
+    "pool_basis": "paho_lab_survey",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "BRA"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/13-modi-cppi_ericksonmoura.pdf",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "ar-anlis-biv",
+    "institution_id": "ar-anlis",
+    "commercial_name": "Antiveneno bothrópico bivalente",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": true,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops"
+    ],
+    "immunizing_pool": [
+      "Bothrops alternatus",
+      "Bothrops diporus"
+    ],
+    "pool_basis": "package_insert",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "ARG"
+    ],
+    "package_insert_url": "https://www.argentina.gob.ar/sites/default/files/600-iav-001-04_antiveneno_bothropico_bivalente.pdf",
+    "who_profile_url": null,
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.argentina.gob.ar/sites/default/files/600-iav-001-04_antiveneno_bothropico_bivalente.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.argentina.gob.ar/node/469704"
+    ]
+  },
+  {
+    "id": "ar-anlis-tet",
+    "institution_id": "ar-anlis",
+    "commercial_name": "Antiveneno bothrópico tetravalente",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": true,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops"
+    ],
+    "immunizing_pool": [
+      "Bothrops alternatus",
+      "Bothrops diporus",
+      "Bothrops jararaca",
+      "Bothrops jararacussu"
+    ],
+    "pool_basis": "multiple_sources",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "ARG"
+    ],
+    "package_insert_url": "https://www.argentina.gob.ar/sites/default/files/600-iav-002-04_antiveneno_bothropico_tetravalente.pdf",
+    "who_profile_url": null,
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.argentina.gob.ar/sites/default/files/600-iav-002-04_antiveneno_bothropico_tetravalente.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.argentina.gob.ar/node/469704"
+    ]
+  },
+  {
+    "id": "ar-anlis-cro",
+    "institution_id": "ar-anlis",
+    "commercial_name": "Antiveneno crotálico",
+    "valency": "monovalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": true,
+    "host_animal": "equine",
+    "target_genera": [
+      "Crotalus"
+    ],
+    "immunizing_pool": [
+      "Crotalus durissus"
+    ],
+    "pool_basis": "package_insert",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "ARG"
+    ],
+    "package_insert_url": "https://www.argentina.gob.ar/sites/default/files/600-iav-003-04_antiveneno_crotalico.pdf",
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.argentina.gob.ar/sites/default/files/600-iav-003-04_antiveneno_crotalico.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.argentina.gob.ar/node/469704",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "ar-anlis-mic",
+    "institution_id": "ar-anlis",
+    "commercial_name": "Antiveneno elapídico (Micrurus)",
+    "valency": "monovalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": true,
+    "host_animal": "equine",
+    "target_genera": [
+      "Micrurus"
+    ],
+    "immunizing_pool": [
+      "Micrurus pyrrhocryptus"
+    ],
+    "pool_basis": "multiple_sources",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "ARG"
+    ],
+    "package_insert_url": "https://www.argentina.gob.ar/sites/default/files/600-iav-004-04_antiveneno_elapidico.pdf",
+    "who_profile_url": null,
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.argentina.gob.ar/sites/default/files/600-iav-004-04_antiveneno_elapidico.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.argentina.gob.ar/node/469704"
+    ]
+  },
+  {
+    "id": "ar-peron-biv",
+    "institution_id": "ar-tomas-peron",
+    "commercial_name": "Suero antibothrópico bivalente",
+    "valency": "polyvalent",
+    "antibody_format": null,
+    "presentation": null,
+    "cold_chain_required": null,
+    "host_animal": null,
+    "target_genera": [
+      "Bothrops"
+    ],
+    "immunizing_pool": [
+      "Bothrops alternatus",
+      "Bothrops diporus"
+    ],
+    "pool_basis": "paho_lab_survey",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "ARG"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": null,
+    "notes": {
+      "pt": "Registro provincial (Buenos Aires), não nacional.",
+      "en": "Provincial registration (Buenos Aires), not national."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.paho.org/sites/default/files/body-data/2025/06/12-modi-ibtomasperon_pabloabrahamovich.pdf"
+    ]
+  },
+  {
+    "id": "ar-biol-pol",
+    "institution_id": "ar-biol",
+    "commercial_name": "Suero Antiofídico Polivalente BIOL",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "lyophilized",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Crotalus"
+    ],
+    "immunizing_pool": [
+      "Bothrops alternatus",
+      "Bothrops diporus",
+      "Crotalus durissus"
+    ],
+    "pool_basis": "who_database",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "ARG",
+      "BOL",
+      "PRY"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8915907",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "ar-biol-ca",
+    "institution_id": "ar-biol",
+    "commercial_name": "Suero Antiofídico Centroamericano BIOL",
+    "valency": "polyvalent",
+    "antibody_format": null,
+    "presentation": null,
+    "cold_chain_required": null,
+    "host_animal": null,
+    "target_genera": [
+      "Bothrops",
+      "Crotalus",
+      "Metlapilcoatlus"
+    ],
+    "immunizing_pool": [
+      "Bothrops asper",
+      "Crotalus simus",
+      "Metlapilcoatlus nummifer"
+    ],
+    "pool_basis": "who_database",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "GTM"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "ar-biol-clb",
+    "institution_id": "ar-biol",
+    "commercial_name": "Suero Antiofídico Centroamericano BIOL CLB",
+    "valency": "polyvalent",
+    "antibody_format": null,
+    "presentation": null,
+    "cold_chain_required": null,
+    "host_animal": null,
+    "target_genera": [
+      "Bothrops",
+      "Crotalus",
+      "Lachesis"
+    ],
+    "immunizing_pool": [
+      "Bothrops asper",
+      "Crotalus simus",
+      "Lachesis muta"
+    ],
+    "pool_basis": "who_database",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "NIC",
+      "PAN",
+      "HND"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "bo-inlasa-bc",
+    "institution_id": "bo-inlasa",
+    "commercial_name": "Suero antiofídico botrópico-crotálico",
+    "valency": "polyvalent",
+    "antibody_format": "IgG",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "donkey",
+    "target_genera": [
+      "Bothrops",
+      "Crotalus"
+    ],
+    "immunizing_pool": [
+      "Bothrops atrox",
+      "Bothrops neuwiedi",
+      "Crotalus durissus"
+    ],
+    "pool_basis": "who_database",
+    "paraspecific_coverage": [
+      {
+        "species": "Bothrops jonathani",
+        "evidence_level": "manufacturer_claim"
+      }
+    ],
+    "registered_countries_iso3": [
+      "BOL"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "bo-inlasa-bl",
+    "institution_id": "bo-inlasa",
+    "commercial_name": "Suero antiofídico botrópico-laquésico",
+    "valency": "polyvalent",
+    "antibody_format": "IgG",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "donkey",
+    "target_genera": [
+      "Bothrops",
+      "Lachesis"
+    ],
+    "immunizing_pool": [
+      "Bothrops atrox",
+      "Bothrops neuwiedi",
+      "Lachesis muta"
+    ],
+    "pool_basis": "who_database",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "BOL"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "co-ins-pol",
+    "institution_id": "co-ins",
+    "commercial_name": "Suero Antiofídico Polivalente INS",
+    "valency": "polyvalent",
+    "antibody_format": "IgG",
+    "presentation": "liquid",
+    "cold_chain_required": true,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Crotalus",
+      "Lachesis",
+      "Porthidium"
+    ],
+    "immunizing_pool": [
+      "Bothrops asper",
+      "Bothrops atrox",
+      "Crotalus durissus",
+      "Lachesis muta",
+      "Lachesis acrochorda",
+      "Porthidium lansbergii"
+    ],
+    "pool_basis": "paho_lab_survey",
+    "paraspecific_coverage": [
+      {
+        "species": "Bothriechis aurifer",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis nigroviridis",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis supraciliaris",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrocophias campbelli",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrocophias colombianus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrocophias myersi",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops bilineatus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops diporus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops jararaca",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops mattogrossensis",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops pictus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Porthidium arcosae",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Porthidium dunni",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Porthidium hespere",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Porthidium porrasi",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Porthidium volcanicum",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Porthidium yucatanicum",
+        "evidence_level": "manufacturer_claim"
+      }
+    ],
+    "registered_countries_iso3": [
+      "COL"
+    ],
+    "package_insert_url": "https://www.ins.gov.co/lineas-de-accion/Produccion/SiteAssets/Paginas/suero-antiofidico-polivalente/Inserto%20Suero%20Antiof%C3%ADdico%20Polivalente.pdf",
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.ins.gov.co/lineas-de-accion/Produccion/SiteAssets/Paginas/suero-antiofidico-polivalente/Inserto%20Suero%20Antiof%C3%ADdico%20Polivalente.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "co-ins-cor",
+    "institution_id": "co-ins",
+    "commercial_name": "Suero Anticoral Polivalente INS",
+    "valency": "polyvalent",
+    "antibody_format": "IgG",
+    "presentation": "liquid",
+    "cold_chain_required": true,
+    "host_animal": "equine",
+    "target_genera": [
+      "Micrurus"
+    ],
+    "immunizing_pool": [
+      "Micrurus mipartitus",
+      "Micrurus surinamensis"
+    ],
+    "pool_basis": "who_database",
+    "paraspecific_coverage": [
+      {
+        "species": "Micrurus lemniscatus",
+        "evidence_level": "manufacturer_claim"
+      }
+    ],
+    "registered_countries_iso3": [
+      "COL"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "co-probiol-pol",
+    "institution_id": "co-probiol",
+    "commercial_name": "Suero Antiofídico Polivalente Liofilizado Probiol",
+    "valency": "polyvalent",
+    "antibody_format": "IgG",
+    "presentation": "lyophilized",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Crotalus",
+      "Lachesis"
+    ],
+    "immunizing_pool": [
+      "Bothrops asper",
+      "Bothrops atrox",
+      "Crotalus durissus",
+      "Lachesis muta"
+    ],
+    "pool_basis": "who_database",
+    "paraspecific_coverage": [
+      {
+        "species": "Lachesis acrochorda",
+        "evidence_level": "independent_evidence"
+      }
+    ],
+    "registered_countries_iso3": [],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": {
+      "pt": "Declarado fraudulento pelo INVIMA (Alerta 175-2026). A composição abaixo é a que consta na base da OMS de 2023 e não deve ser tomada como garantia.",
+      "en": "Declared fraudulent by INVIMA (Alert 175-2026). The composition below is what the 2023 WHO database lists and is no guarantee."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.invima.gov.co/alertas-sanitarias/suero-antiofidico-polivalente-liofilizado-probiol-inmunoglobulina-equina-concentrada-purificada-liofilizada-para-maxima",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "cr-icp-poli",
+    "institution_id": "cr-icp",
+    "commercial_name": "PoliVal-ICP (líquido)",
+    "valency": "polyvalent",
+    "antibody_format": "IgG",
+    "presentation": "liquid",
+    "cold_chain_required": true,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Crotalus",
+      "Lachesis"
+    ],
+    "immunizing_pool": [
+      "Bothrops asper",
+      "Crotalus simus",
+      "Lachesis stenophrys"
+    ],
+    "pool_basis": "multiple_sources",
+    "paraspecific_coverage": [
+      {
+        "species": "Agkistrodon bilineatus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Agkistrodon contortrix",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Agkistrodon piscivorus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Atropoides picadoi",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis bicolor",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis lateralis",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis marchi",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis rowleyi",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis schlegelii",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis supraciliaris",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis thalassinus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops alternatus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops atrox",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops barnetti",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops brazili",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops caribbaeus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops diporus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops jararaca",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops jararacussu",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops lanceolatus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops moojeni",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops neuwiedi",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops pictus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Cerrophidion godmani",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Cerrophidion petlalcalensis",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Cerrophidion tzotzilorum",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus adamanteus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus atrox",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus basiliscus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus horridus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus viridis",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Lachesis acrochorda",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Lachesis melanocephala",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Lachesis muta",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Metlapilcoatlus indomitus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Metlapilcoatlus mexicanus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Metlapilcoatlus nummifer",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Metlapilcoatlus occiduus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Metlapilcoatlus olmec",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Mixcoatlus barbouri",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Porthidium lansbergii",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Porthidium nasutum",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Porthidium ophryomegas",
+        "evidence_level": "manufacturer_claim"
+      }
+    ],
+    "registered_countries_iso3": [
+      "CRI",
+      "PAN",
+      "NIC",
+      "HND"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "cr-icp-polilio",
+    "institution_id": "cr-icp",
+    "commercial_name": "PoliVal-ICP (liofilizado)",
+    "valency": "polyvalent",
+    "antibody_format": "IgG",
+    "presentation": "lyophilized",
+    "cold_chain_required": false,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Crotalus",
+      "Lachesis"
+    ],
+    "immunizing_pool": [
+      "Bothrops asper",
+      "Crotalus simus",
+      "Lachesis stenophrys"
+    ],
+    "pool_basis": "multiple_sources",
+    "paraspecific_coverage": [
+      {
+        "species": "Agkistrodon bilineatus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Agkistrodon contortrix",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Agkistrodon piscivorus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Atropoides picadoi",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis bicolor",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis lateralis",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis marchi",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis rowleyi",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis schlegelii",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis supraciliaris",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothriechis thalassinus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops alternatus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops atrox",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops barnetti",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops brazili",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops caribbaeus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops diporus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops jararaca",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops jararacussu",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops lanceolatus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops moojeni",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops neuwiedi",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops pictus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Cerrophidion godmani",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Cerrophidion petlalcalensis",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Cerrophidion tzotzilorum",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus adamanteus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus atrox",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus basiliscus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus horridus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus viridis",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Lachesis acrochorda",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Lachesis melanocephala",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Lachesis muta",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Metlapilcoatlus indomitus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Metlapilcoatlus mexicanus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Metlapilcoatlus nummifer",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Metlapilcoatlus occiduus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Metlapilcoatlus olmec",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Mixcoatlus barbouri",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Porthidium lansbergii",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Porthidium nasutum",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Porthidium ophryomegas",
+        "evidence_level": "manufacturer_claim"
+      }
+    ],
+    "registered_countries_iso3": [
+      "CRI",
+      "PAN",
+      "NIC",
+      "HND",
+      "GTM"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://crhoy.com/ciencia/todo-sobre-el-suero-antiofidico-instituto-clodomiro-picado-explica-su-produccion-y-modo-de-accion/",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "cr-icp-coral",
+    "institution_id": "cr-icp",
+    "commercial_name": "CoRal-ICP",
+    "valency": "monovalent",
+    "antibody_format": "IgG",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Micrurus"
+    ],
+    "immunizing_pool": [
+      "Micrurus nigrocinctus"
+    ],
+    "pool_basis": "multiple_sources",
+    "paraspecific_coverage": [
+      {
+        "species": "Micrurus fulvius",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Micrurus tener",
+        "evidence_level": "manufacturer_claim"
+      }
+    ],
+    "registered_countries_iso3": [
+      "CRI",
+      "PAN",
+      "NIC",
+      "HND"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "ec-inspi-bot",
+    "institution_id": "ec-inspi",
+    "commercial_name": "Suero Antiofídico Bothrópico Polivalente",
+    "valency": "polyvalent",
+    "antibody_format": null,
+    "presentation": null,
+    "cold_chain_required": null,
+    "host_animal": null,
+    "target_genera": [
+      "Bothrops"
+    ],
+    "immunizing_pool": [
+      "Bothrops asper",
+      "Bothrops atrox"
+    ],
+    "pool_basis": "who_database",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "ECU"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": {
+      "pt": "Produto histórico: a fabricação está interrompida.",
+      "en": "Historical product: manufacturing is halted."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.paho.org/sites/default/files/body-data/2025/06/15-modi-inspi_jocelyncalderon.pdf",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "mx-birmex-viper",
+    "institution_id": "mx-birmex",
+    "commercial_name": "Faboterápico Polivalente Antiviperino",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "lyophilized",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Crotalus"
+    ],
+    "immunizing_pool": [
+      "Bothrops asper",
+      "Crotalus basiliscus"
+    ],
+    "pool_basis": "paho_lab_survey",
+    "paraspecific_coverage": [
+      {
+        "species": "Agkistrodon bilineatus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops atrox",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops diporus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops jararaca",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Bothrops mattogrossensis",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus atrox",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus ravus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus simus",
+        "evidence_level": "manufacturer_claim"
+      }
+    ],
+    "registered_countries_iso3": [
+      "MEX"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": {
+      "pt": "Sem produção atual documentada.",
+      "en": "No documented current production."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://datos.birmex.gob.mx/wp-content/uploads/2023/05/Avance-y-Resultados-2022-BIRMEX.pdf",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "mx-silanes-anavip",
+    "institution_id": "mx-silanes",
+    "commercial_name": "Anavip",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "lyophilized",
+    "cold_chain_required": false,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Crotalus"
+    ],
+    "immunizing_pool": [
+      "Bothrops asper",
+      "Crotalus simus"
+    ],
+    "pool_basis": "package_insert",
+    "paraspecific_coverage": [
+      {
+        "species": "Agkistrodon contortrix",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Agkistrodon piscivorus",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Crotalus adamanteus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus atrox",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus horridus",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Crotalus molossus",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Crotalus oreganus",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Crotalus ruber",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Crotalus scutulatus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus viridis",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Sistrurus miliarius",
+        "evidence_level": "independent_evidence"
+      }
+    ],
+    "registered_countries_iso3": [
+      "USA",
+      "MEX"
+    ],
+    "package_insert_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a16596a5-e87e-40c2-8e34-cea5839849c3",
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a16596a5-e87e-40c2-8e34-cea5839849c3",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "mx-silanes-antivipmyn",
+    "institution_id": "mx-silanes",
+    "commercial_name": "Antivipmyn",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "lyophilized",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Crotalus"
+    ],
+    "immunizing_pool": [
+      "Bothrops asper",
+      "Crotalus simus"
+    ],
+    "pool_basis": "multiple_sources",
+    "paraspecific_coverage": [
+      {
+        "species": "Agkistrodon taylori",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus atrox",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus scutulatus",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Crotalus tzabcan",
+        "evidence_level": "manufacturer_claim"
+      },
+      {
+        "species": "Sistrurus catenatus",
+        "evidence_level": "manufacturer_claim"
+      }
+    ],
+    "registered_countries_iso3": [
+      "MEX"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://cumming.ucalgary.ca/sites/default/files/teams/127/CPT%20Pearl%20Rattlesnake%20Antivenom.pdf",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "mx-silanes-tri",
+    "institution_id": "mx-silanes",
+    "commercial_name": "Antivipmyn TRI",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": null,
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Crotalus",
+      "Lachesis"
+    ],
+    "immunizing_pool": [
+      "Bothrops asper",
+      "Crotalus durissus",
+      "Lachesis muta"
+    ],
+    "pool_basis": "who_database",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "MEX"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": {
+      "pt": "Um estudo pré-clínico não encontrou neutralização da letalidade do veneno de B. atrox da Guiana Francesa, e os autores pedem avaliar alternativas.",
+      "en": "A preclinical study found no neutralisation of the lethality of French Guiana B. atrox venom, and authors call for testing alternatives."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7589911/",
+      "https://pubmed.ncbi.nlm.nih.gov/31726079/",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "mx-silanes-coral",
+    "institution_id": "mx-silanes",
+    "commercial_name": "Coralmyn",
+    "valency": "monovalent",
+    "antibody_format": "F(ab')2",
+    "presentation": null,
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Micrurus"
+    ],
+    "immunizing_pool": [
+      "Micrurus nigrocinctus"
+    ],
+    "pool_basis": "who_database",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "MEX"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.paho.org/sites/default/files/body-data/2025/06/03-fondoestrategico_noragiron_2.pdf",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "pe-cnpb-bot",
+    "institution_id": "pe-cnpb",
+    "commercial_name": "Suero Antibotrópico Tetravalente",
+    "valency": "polyvalent",
+    "antibody_format": "IgG",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Bothrocophias"
+    ],
+    "immunizing_pool": [
+      "Bothrops atrox",
+      "Bothrops brazili",
+      "Bothrops pictus",
+      "Bothrocophias hyoprora"
+    ],
+    "pool_basis": "multiple_sources",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "PER"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": {
+      "pt": "Era polivalente com cinco venenos e passou a tetravalente. Listamos as quatro espécies comuns à OPAS e à OMS; a composição atual não foi confirmada.",
+      "en": "Formerly five venoms, now tetravalent. We list the four species common to PAHO and WHO; the current composition is unconfirmed."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/17-modi-cnpb_noemisarmiento.pdf",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "pe-cnpb-cro",
+    "institution_id": "pe-cnpb",
+    "commercial_name": "Suero Anticrotálico Monovalente",
+    "valency": "monovalent",
+    "antibody_format": "IgG",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Crotalus"
+    ],
+    "immunizing_pool": [
+      "Crotalus durissus"
+    ],
+    "pool_basis": "paho_lab_survey",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "PER"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/17-modi-cnpb_noemisarmiento.pdf",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "pe-cnpb-lac",
+    "institution_id": "pe-cnpb",
+    "commercial_name": "Suero Antilachésico Monovalente",
+    "valency": "monovalent",
+    "antibody_format": "IgG",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Lachesis"
+    ],
+    "immunizing_pool": [
+      "Lachesis muta"
+    ],
+    "pool_basis": "paho_lab_survey",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "PER"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/17-modi-cnpb_noemisarmiento.pdf",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "ve-biotecfar-saop",
+    "institution_id": "ve-biotecfar",
+    "commercial_name": "Suero Antiofídico Polivalente (SAOP)",
+    "valency": "polyvalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops",
+      "Crotalus",
+      "Porthidium"
+    ],
+    "immunizing_pool": [
+      "Bothrops atrox",
+      "Bothrops venezuelensis",
+      "Crotalus durissus",
+      "Porthidium lansbergii"
+    ],
+    "pool_basis": "who_database",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [
+      "VEN"
+    ],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/18-modi-biotecfar_marianacepeda.pdf",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "us-btg-crofab",
+    "institution_id": "us-btg",
+    "commercial_name": "CroFab",
+    "valency": "polyvalent",
+    "antibody_format": "Fab",
+    "presentation": "lyophilized",
+    "cold_chain_required": true,
+    "host_animal": "ovine",
+    "target_genera": [
+      "Crotalus",
+      "Agkistrodon"
+    ],
+    "immunizing_pool": [
+      "Crotalus atrox",
+      "Crotalus adamanteus",
+      "Crotalus scutulatus",
+      "Agkistrodon piscivorus"
+    ],
+    "pool_basis": "package_insert",
+    "paraspecific_coverage": [
+      {
+        "species": "Agkistrodon contortrix",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Agkistrodon taylori",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Crotalus horridus",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Crotalus molossus",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Crotalus oreganus",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Crotalus ruber",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Crotalus viridis",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Sistrurus catenatus",
+        "evidence_level": "independent_evidence"
+      },
+      {
+        "species": "Sistrurus miliarius",
+        "evidence_level": "independent_evidence"
+      }
+    ],
+    "registered_countries_iso3": [
+      "USA"
+    ],
+    "package_insert_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77abd784-3387-420d-abdc-4fe97215d233",
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77abd784-3387-420d-abdc-4fe97215d233",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "us-pfizer-coral",
+    "institution_id": "us-pfizer",
+    "commercial_name": "North American Coral Snake Antivenin",
+    "valency": "monovalent",
+    "antibody_format": null,
+    "presentation": "lyophilized",
+    "cold_chain_required": true,
+    "host_animal": "equine",
+    "target_genera": [
+      "Micrurus"
+    ],
+    "immunizing_pool": [
+      "Micrurus fulvius"
+    ],
+    "pool_basis": "package_insert",
+    "paraspecific_coverage": [
+      {
+        "species": "Micrurus tener",
+        "evidence_level": "independent_evidence"
+      }
+    ],
+    "registered_countries_iso3": [
+      "USA"
+    ],
+    "package_insert_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d0f94b4-82ca-37c7-edb0-4f0702cf6c8d",
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d0f94b4-82ca-37c7-edb0-4f0702cf6c8d",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "gb-micropharm-bothrofav",
+    "institution_id": "gb-micropharm",
+    "commercial_name": "BothroFAV",
+    "valency": "monovalent",
+    "antibody_format": "F(ab')2",
+    "presentation": "liquid",
+    "cold_chain_required": null,
+    "host_animal": "equine",
+    "target_genera": [
+      "Bothrops"
+    ],
+    "immunizing_pool": [
+      "Bothrops lanceolatus"
+    ],
+    "pool_basis": "multiple_sources",
+    "paraspecific_coverage": [],
+    "registered_countries_iso3": [],
+    "package_insert_url": null,
+    "who_profile_url": "https://snbdatainfo.who.int/",
+    "notes": {
+      "pt": "Fornecido por acesso especial da agência francesa (ANSM), não por registro comum.",
+      "en": "Supplied under special access from the French agency (ANSM), not a standard registration."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10976126",
+      "https://ansm.sante.fr/tableau-acces-derogatoire/bothrofav",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  }
+]

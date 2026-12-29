@@ -1,0 +1,23 @@
+name: Links externos
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Testar as URLs citadas
+        run: node ferramentas/check_links.mjs | tee -a "$GITHUB_STEP_SUMMARY"

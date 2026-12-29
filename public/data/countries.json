@@ -1,0 +1,1741 @@
+[
+  {
+    "iso3": "ABW",
+    "name": "Aruba",
+    "name_pt": "Aruba",
+    "subregion": "Caribbean",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Crotalus"
+    ],
+    "medically_important_species": [
+      "Crotalus durissus"
+    ],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Uma única espécie, a cascavel endêmica de Aruba (tratada pela OMS como Crotalus durissus). Fornecedor de antiveneno não identificado.",
+      "en": "A single species, the endemic Aruba rattlesnake (treated by WHO as Crotalus durissus). Antivenom supplier not identified."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6042683/",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "AIA",
+    "name": "Anguilla",
+    "name_pt": "Anguilla",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "ARG",
+    "name": "Argentina",
+    "name_pt": "Argentina",
+    "subregion": "South America",
+    "autonomy_status": "producer_exporter",
+    "medically_important_genera": [
+      "Bothrops",
+      "Crotalus",
+      "Micrurus"
+    ],
+    "medically_important_species": [
+      "Bothrops alternatus",
+      "Bothrops ammodytoides",
+      "Bothrops diporus",
+      "Bothrops jararaca",
+      "Bothrops jararacussu",
+      "Bothrops jonathani",
+      "Bothrops moojeni",
+      "Bothrops pubescens",
+      "Crotalus durissus",
+      "Micrurus altirostris",
+      "Micrurus corallinus",
+      "Micrurus frontalis",
+      "Micrurus lemniscatus",
+      "Micrurus pyrrhocryptus"
+    ],
+    "supplied_by_institution_ids": [
+      "ar-anlis",
+      "ar-tomas-peron",
+      "ar-biol"
+    ],
+    "epidemiological_note": {
+      "pt": "Dois produtores públicos (ANLIS e Tomás Perón) e um privado exportador (BIOL).",
+      "en": "Two public producers (ANLIS and Tomás Perón) and one private exporter (BIOL)."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://periferia.com.ar/innovacion/el-malbran-aumento-un-50-la-produccion-de-antivenenos-ante-la-llegada-de-el-nino/",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "ATG",
+    "name": "Antigua and Barbuda",
+    "name_pt": "Antígua e Barbuda",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "BES",
+    "name": "Caribbean Netherlands",
+    "name_pt": "Países Baixos Caribenhos",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "BHS",
+    "name": "Bahamas",
+    "name_pt": "Bahamas",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "BLM",
+    "name": "Saint Barthélemy",
+    "name_pt": "São Bartolomeu",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "BLZ",
+    "name": "Belize",
+    "name_pt": "Belize",
+    "subregion": "Central America",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Agkistrodon",
+      "Bothriechis",
+      "Bothrops",
+      "Crotalus",
+      "Metlapilcoatlus",
+      "Micrurus",
+      "Porthidium"
+    ],
+    "medically_important_species": [
+      "Agkistrodon russeolus",
+      "Bothriechis schlegelii",
+      "Bothrops asper",
+      "Crotalus tzabcan",
+      "Metlapilcoatlus mexicanus",
+      "Micrurus diastema",
+      "Porthidium nasutum"
+    ],
+    "supplied_by_institution_ids": [
+      "cr-icp"
+    ],
+    "epidemiological_note": {
+      "pt": "Depende do ICP (Costa Rica), único fornecedor documentado.",
+      "en": "Depends on ICP (Costa Rica), the only documented supplier."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6042683/",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "BMU",
+    "name": "Bermuda",
+    "name_pt": "Bermudas",
+    "subregion": "North America",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "BOL",
+    "name": "Bolivia",
+    "name_pt": "Bolívia",
+    "subregion": "South America",
+    "autonomy_status": "producer_partial",
+    "medically_important_genera": [
+      "Bothrocophias",
+      "Bothrops",
+      "Crotalus",
+      "Lachesis",
+      "Micrurus"
+    ],
+    "medically_important_species": [
+      "Bothrocophias andianus",
+      "Bothrocophias hyoprora",
+      "Bothrocophias microphthalmus",
+      "Bothrops atrox",
+      "Bothrops bilineatus",
+      "Bothrops brazili",
+      "Bothrops diporus",
+      "Bothrops jonathani",
+      "Bothrops mattogrossensis",
+      "Bothrops moojeni",
+      "Bothrops sanctaecrucis",
+      "Bothrops taeniatus",
+      "Crotalus durissus",
+      "Lachesis muta",
+      "Micrurus annellatus",
+      "Micrurus hemprichii",
+      "Micrurus lemniscatus",
+      "Micrurus narduccii",
+      "Micrurus obscurus",
+      "Micrurus pyrrhocryptus",
+      "Micrurus spixii",
+      "Micrurus surinamensis"
+    ],
+    "supplied_by_institution_ids": [
+      "ar-biol",
+      "bo-inlasa"
+    ],
+    "epidemiological_note": {
+      "pt": "O INLASA cobre Bothrops, Crotalus e Lachesis, mas não encontramos soro nacional para Micrurus. O BIOL também é licenciado no país.",
+      "en": "INLASA covers Bothrops, Crotalus and Lachesis, but we found no national antivenom for Micrurus. BIOL is also licensed there."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "BRA",
+    "name": "Brazil",
+    "name_pt": "Brasil",
+    "subregion": "South America",
+    "autonomy_status": "producer_exporter",
+    "medically_important_genera": [
+      "Bothrocophias",
+      "Bothrops",
+      "Crotalus",
+      "Lachesis",
+      "Micrurus"
+    ],
+    "medically_important_species": [
+      "Bothrocophias hyoprora",
+      "Bothrocophias microphthalmus",
+      "Bothrops alcatraz",
+      "Bothrops alternatus",
+      "Bothrops atrox",
+      "Bothrops bilineatus",
+      "Bothrops brazili",
+      "Bothrops diporus",
+      "Bothrops erythromelas",
+      "Bothrops insularis",
+      "Bothrops jararaca",
+      "Bothrops jararacussu",
+      "Bothrops leucurus",
+      "Bothrops lutzi",
+      "Bothrops marmoratus",
+      "Bothrops mattogrossensis",
+      "Bothrops moojeni",
+      "Bothrops neuwiedi",
+      "Bothrops oligobalius",
+      "Bothrops pauloensis",
+      "Bothrops pubescens",
+      "Bothrops taeniatus",
+      "Crotalus durissus",
+      "Lachesis muta",
+      "Micrurus altirostris",
+      "Micrurus annellatus",
+      "Micrurus brasiliensis",
+      "Micrurus collaris",
+      "Micrurus corallinus",
+      "Micrurus filiformis",
+      "Micrurus frontalis",
+      "Micrurus hemprichii",
+      "Micrurus ibiboboca",
+      "Micrurus isozonus",
+      "Micrurus lemniscatus",
+      "Micrurus narduccii",
+      "Micrurus obscurus",
+      "Micrurus paraensis",
+      "Micrurus psyches",
+      "Micrurus pyrrhocryptus",
+      "Micrurus remotus",
+      "Micrurus scutiventris",
+      "Micrurus spixii",
+      "Micrurus surinamensis"
+    ],
+    "supplied_by_institution_ids": [
+      "br-butantan",
+      "br-ivb",
+      "br-funed"
+    ],
+    "epidemiological_note": {
+      "pt": "Quatro laboratórios públicos, três com produção recente. O Butantan foi fornecedor único por anos; Funed e IVB voltaram a produzir em 2025.",
+      "en": "Four public laboratories, three with recent production. Butantan was the sole supplier for years; Funed and IVB resumed production in 2025."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.bra1.com.br/geral/id-705805/exportacoes_de_soros_do_butantan_disparam_55__e_alcancam_12_paises",
+      "https://www.funed.mg.gov.br/2026/12/destaque/nota-oficial/",
+      "https://atribunarj.com.br/materia/instituto-vital-brazil-retoma-producao-de-soros-e-fabrica-150-mil-ampolas",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "BRB",
+    "name": "Barbados",
+    "name_pt": "Barbados",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "CAN",
+    "name": "Canada",
+    "name_pt": "Canadá",
+    "subregion": "North America",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Crotalus",
+      "Sistrurus"
+    ],
+    "medically_important_species": [
+      "Crotalus horridus",
+      "Crotalus oreganus",
+      "Crotalus viridis",
+      "Sistrurus catenatus"
+    ],
+    "supplied_by_institution_ids": [
+      "mx-silanes",
+      "us-btg"
+    ],
+    "epidemiological_note": {
+      "pt": "Sem produtor. Em 2025, Alberta e Saskatchewan passaram a recomendar o Antivipmyn no lugar do CroFab.",
+      "en": "No producer. In 2025 Alberta and Saskatchewan switched their recommendation from CroFab to Antivipmyn."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://cumming.ucalgary.ca/sites/default/files/teams/127/CPT%20Pearl%20Rattlesnake%20Antivenom.pdf",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "CHL",
+    "name": "Chile",
+    "name_pt": "Chile",
+    "subregion": "South America",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "A OMS não lista viperídeos nem elapídeos terrestres de importância médica no Chile.",
+      "en": "WHO lists no medically important vipers or terrestrial elapids in Chile."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "COL",
+    "name": "Colombia",
+    "name_pt": "Colômbia",
+    "subregion": "South America",
+    "autonomy_status": "producer_partial",
+    "medically_important_genera": [
+      "Bothriechis",
+      "Bothrocophias",
+      "Bothrops",
+      "Crotalus",
+      "Lachesis",
+      "Micrurus",
+      "Porthidium"
+    ],
+    "medically_important_species": [
+      "Bothriechis schlegelii",
+      "Bothrocophias campbelli",
+      "Bothrocophias colombianus",
+      "Bothrocophias hyoprora",
+      "Bothrocophias microphthalmus",
+      "Bothrocophias myersi",
+      "Bothrops asper",
+      "Bothrops atrox",
+      "Bothrops bilineatus",
+      "Bothrops oligobalius",
+      "Bothrops punctatus",
+      "Bothrops taeniatus",
+      "Bothrops venezuelensis",
+      "Crotalus durissus",
+      "Lachesis acrochorda",
+      "Lachesis muta",
+      "Micrurus clarki",
+      "Micrurus dissoleucus",
+      "Micrurus dumerilii",
+      "Micrurus filiformis",
+      "Micrurus hemprichii",
+      "Micrurus isozonus",
+      "Micrurus lemniscatus",
+      "Micrurus mipartitus",
+      "Micrurus narduccii",
+      "Micrurus nigrocinctus",
+      "Micrurus obscurus",
+      "Micrurus remotus",
+      "Micrurus scutiventris",
+      "Micrurus surinamensis",
+      "Porthidium lansbergii",
+      "Porthidium nasutum"
+    ],
+    "supplied_by_institution_ids": [
+      "co-ins",
+      "cr-icp"
+    ],
+    "epidemiological_note": {
+      "pt": "O INS é o produtor público, com capacidade em queda. Há relato de importação de PoliVal-ICP liofilizado.",
+      "en": "INS is the public producer, with falling capacity. Imports of lyophilised PoliVal-ICP have been reported."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.lafm.com.co/sociedad/antivenenos-ins-instituto-nacional-salud-colombia-produccion-riesgo-420533",
+      "https://www.edicionmedica.com.co/secciones/gestion/colombia-primer-pais-de-america-latina-en-implementar-protocolo-de-la-oms-contra-la-resistencia-antimicrobiana-7145",
+      "https://crhoy.com/ciencia/todo-sobre-el-suero-antiofidico-instituto-clodomiro-picado-explica-su-produccion-y-modo-de-accion/",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "CRI",
+    "name": "Costa Rica",
+    "name_pt": "Costa Rica",
+    "subregion": "Central America",
+    "autonomy_status": "producer_exporter",
+    "medically_important_genera": [
+      "Agkistrodon",
+      "Atropoides",
+      "Bothriechis",
+      "Bothrops",
+      "Cerrophidion",
+      "Crotalus",
+      "Lachesis",
+      "Metlapilcoatlus",
+      "Micrurus",
+      "Porthidium"
+    ],
+    "medically_important_species": [
+      "Agkistrodon howardgloydi",
+      "Atropoides picadoi",
+      "Bothriechis lateralis",
+      "Bothriechis nigroviridis",
+      "Bothriechis schlegelii",
+      "Bothriechis supraciliaris",
+      "Bothrops asper",
+      "Cerrophidion sasai",
+      "Crotalus simus",
+      "Lachesis melanocephala",
+      "Lachesis stenophrys",
+      "Metlapilcoatlus mexicanus",
+      "Micrurus alleni",
+      "Micrurus clarki",
+      "Micrurus mipartitus",
+      "Micrurus nigrocinctus",
+      "Porthidium nasutum",
+      "Porthidium ophryomegas",
+      "Porthidium porrasi",
+      "Porthidium volcanicum"
+    ],
+    "supplied_by_institution_ids": [
+      "cr-icp"
+    ],
+    "epidemiological_note": {
+      "pt": "Autossuficiente via ICP, que também abastece boa parte da América Central.",
+      "en": "Self-sufficient through ICP, which also supplies much of Central America."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "CUB",
+    "name": "Cuba",
+    "name_pt": "Cuba",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "CUW",
+    "name": "Curaçao",
+    "name_pt": "Curaçao",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "CYM",
+    "name": "Cayman Islands",
+    "name_pt": "Ilhas Cayman",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "DMA",
+    "name": "Dominica",
+    "name_pt": "Dominica",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "DOM",
+    "name": "Dominican Republic",
+    "name_pt": "República Dominicana",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "ECU",
+    "name": "Ecuador",
+    "name_pt": "Equador",
+    "subregion": "South America",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Bothriechis",
+      "Bothrocophias",
+      "Bothrops",
+      "Lachesis",
+      "Micrurus",
+      "Porthidium"
+    ],
+    "medically_important_species": [
+      "Bothriechis schlegelii",
+      "Bothrocophias campbelli",
+      "Bothrocophias hyoprora",
+      "Bothrocophias lojanus",
+      "Bothrocophias microphthalmus",
+      "Bothrops asper",
+      "Bothrops atrox",
+      "Bothrops bilineatus",
+      "Bothrops brazili",
+      "Bothrops oligobalius",
+      "Bothrops osbornei",
+      "Bothrops punctatus",
+      "Bothrops taeniatus",
+      "Lachesis acrochorda",
+      "Lachesis muta",
+      "Micrurus annellatus",
+      "Micrurus dumerilii",
+      "Micrurus hemprichii",
+      "Micrurus lemniscatus",
+      "Micrurus mipartitus",
+      "Micrurus narduccii",
+      "Micrurus obscurus",
+      "Micrurus scutiventris",
+      "Micrurus surinamensis",
+      "Porthidium arcosae",
+      "Porthidium nasutum"
+    ],
+    "supplied_by_institution_ids": [
+      "cr-icp"
+    ],
+    "epidemiological_note": {
+      "pt": "Já foi produtor (1981 a 2012–2014). Hoje importa, principalmente da Costa Rica.",
+      "en": "A former producer (1981 to 2012–2014). It now imports, mainly from Costa Rica."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.paho.org/sites/default/files/body-data/2025/06/15-modi-inspi_jocelyncalderon.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "FLK",
+    "name": "Falkland Islands (Malvinas)",
+    "name_pt": "Ilhas Malvinas (Falkland)",
+    "subregion": "South America",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "GLP",
+    "name": "Guadeloupe",
+    "name_pt": "Guadalupe",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "GRD",
+    "name": "Grenada",
+    "name_pt": "Granada",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "GRL",
+    "name": "Greenland",
+    "name_pt": "Groenlândia",
+    "subregion": "North America",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "GTM",
+    "name": "Guatemala",
+    "name_pt": "Guatemala",
+    "subregion": "Central America",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Agkistrodon",
+      "Bothriechis",
+      "Bothrops",
+      "Cerrophidion",
+      "Crotalus",
+      "Metlapilcoatlus",
+      "Micrurus",
+      "Porthidium"
+    ],
+    "medically_important_species": [
+      "Agkistrodon bilineatus",
+      "Agkistrodon russeolus",
+      "Bothriechis aurifer",
+      "Bothriechis bicolor",
+      "Bothriechis schlegelii",
+      "Bothriechis thalassinus",
+      "Bothrops asper",
+      "Cerrophidion godmani",
+      "Crotalus simus",
+      "Crotalus tzabcan",
+      "Metlapilcoatlus mexicanus",
+      "Metlapilcoatlus occiduus",
+      "Metlapilcoatlus olmec",
+      "Micrurus browni",
+      "Micrurus diastema",
+      "Micrurus elegans",
+      "Micrurus nigrocinctus",
+      "Porthidium nasutum",
+      "Porthidium ophryomegas"
+    ],
+    "supplied_by_institution_ids": [
+      "ar-biol",
+      "cr-icp"
+    ],
+    "epidemiological_note": {
+      "pt": "Sem produtor. Abastecido pelo ICP e com produto BIOL licenciado.",
+      "en": "No producer. Supplied by ICP, with a BIOL product licensed."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "GUF",
+    "name": "French Guiana",
+    "name_pt": "Guiana Francesa",
+    "subregion": "South America",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Bothrops",
+      "Crotalus",
+      "Lachesis",
+      "Micrurus"
+    ],
+    "medically_important_species": [
+      "Bothrops atrox",
+      "Bothrops bilineatus",
+      "Bothrops oligobalius",
+      "Bothrops taeniatus",
+      "Crotalus durissus",
+      "Lachesis muta",
+      "Micrurus collaris",
+      "Micrurus hemprichii",
+      "Micrurus lemniscatus",
+      "Micrurus psyches",
+      "Micrurus surinamensis"
+    ],
+    "supplied_by_institution_ids": [
+      "mx-silanes"
+    ],
+    "epidemiological_note": {
+      "pt": "Usa o Antivipmyn Tri, fabricado no México. Há relatos de interrupção no fornecimento.",
+      "en": "Uses Antivipmyn Tri, made in Mexico. Supply interruptions have been reported."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7589911/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6042683/",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "GUY",
+    "name": "Guyana",
+    "name_pt": "Guiana",
+    "subregion": "South America",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Bothrops",
+      "Crotalus",
+      "Lachesis",
+      "Micrurus"
+    ],
+    "medically_important_species": [
+      "Bothrops atrox",
+      "Bothrops bilineatus",
+      "Bothrops oligobalius",
+      "Bothrops taeniatus",
+      "Crotalus durissus",
+      "Lachesis muta",
+      "Micrurus collaris",
+      "Micrurus hemprichii",
+      "Micrurus isozonus",
+      "Micrurus lemniscatus",
+      "Micrurus paraensis",
+      "Micrurus psyches",
+      "Micrurus surinamensis"
+    ],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Sem produtor. A literatura não informa qual antiveneno está disponível: lacuna de informação, não prova de ausência.",
+      "en": "No producer. The literature does not state which antivenom is available: an information gap, not proof of absence."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6042683/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "HND",
+    "name": "Honduras",
+    "name_pt": "Honduras",
+    "subregion": "Central America",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Agkistrodon",
+      "Bothriechis",
+      "Bothrops",
+      "Cerrophidion",
+      "Crotalus",
+      "Metlapilcoatlus",
+      "Micrurus",
+      "Porthidium"
+    ],
+    "medically_important_species": [
+      "Agkistrodon howardgloydi",
+      "Bothriechis guifarroi",
+      "Bothriechis marchi",
+      "Bothriechis schlegelii",
+      "Bothriechis thalassinus",
+      "Bothrops asper",
+      "Cerrophidion wilsoni",
+      "Crotalus simus",
+      "Metlapilcoatlus indomitus",
+      "Metlapilcoatlus mexicanus",
+      "Metlapilcoatlus occiduus",
+      "Micrurus alleni",
+      "Micrurus diastema",
+      "Micrurus nigrocinctus",
+      "Porthidium nasutum",
+      "Porthidium ophryomegas"
+    ],
+    "supplied_by_institution_ids": [
+      "ar-biol",
+      "cr-icp"
+    ],
+    "epidemiological_note": {
+      "pt": "Sem produtor. Abastecido pelo ICP e com produto BIOL licenciado.",
+      "en": "No producer. Supplied by ICP, with a BIOL product licensed."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "HTI",
+    "name": "Haiti",
+    "name_pt": "Haiti",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "JAM",
+    "name": "Jamaica",
+    "name_pt": "Jamaica",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "KNA",
+    "name": "Saint Kitts and Nevis",
+    "name_pt": "São Cristóvão e Névis",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "LCA",
+    "name": "Saint Lucia",
+    "name_pt": "Santa Lúcia",
+    "subregion": "Caribbean",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Bothrops"
+    ],
+    "medically_important_species": [
+      "Bothrops caribbaeus"
+    ],
+    "supplied_by_institution_ids": [
+      "cr-icp"
+    ],
+    "epidemiological_note": {
+      "pt": "Uma espécie endêmica, Bothrops caribbaeus. Usa o PoliVal-ICP, que a cobre de forma paraespecífica.",
+      "en": "One endemic species, Bothrops caribbaeus. Uses PoliVal-ICP, which covers it paraspecifically."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6042683/",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "MAF",
+    "name": "Saint Martin",
+    "name_pt": "São Martinho (França)",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "MEX",
+    "name": "Mexico",
+    "name_pt": "México",
+    "subregion": "North America",
+    "autonomy_status": "producer_exporter",
+    "medically_important_genera": [
+      "Agkistrodon",
+      "Bothriechis",
+      "Bothrops",
+      "Cerrophidion",
+      "Crotalus",
+      "Metlapilcoatlus",
+      "Micruroides",
+      "Micrurus",
+      "Mixcoatlus",
+      "Ophryacus",
+      "Porthidium",
+      "Sistrurus"
+    ],
+    "medically_important_species": [
+      "Agkistrodon bilineatus",
+      "Agkistrodon contortrix",
+      "Agkistrodon piscivorus",
+      "Agkistrodon russeolus",
+      "Agkistrodon taylori",
+      "Bothriechis aurifer",
+      "Bothriechis bicolor",
+      "Bothriechis rowleyi",
+      "Bothriechis schlegelii",
+      "Bothrops asper",
+      "Cerrophidion godmani",
+      "Cerrophidion petlalcalensis",
+      "Cerrophidion tzotzilorum",
+      "Crotalus aquilus",
+      "Crotalus atrox",
+      "Crotalus basiliscus",
+      "Crotalus campbelli",
+      "Crotalus cerastes",
+      "Crotalus culminatus",
+      "Crotalus ehecatl",
+      "Crotalus enyo",
+      "Crotalus intermedius",
+      "Crotalus lepidus",
+      "Crotalus mictlantecuhtli",
+      "Crotalus mitchellii",
+      "Crotalus molossus",
+      "Crotalus morulus",
+      "Crotalus oreganus",
+      "Crotalus ornatus",
+      "Crotalus polystictus",
+      "Crotalus pricei",
+      "Crotalus pyrrhus",
+      "Crotalus ravus",
+      "Crotalus ruber",
+      "Crotalus scutulatus",
+      "Crotalus simus",
+      "Crotalus tigris",
+      "Crotalus totonacus",
+      "Crotalus triseriatus",
+      "Crotalus tzabcan",
+      "Crotalus viridis",
+      "Crotalus willardi",
+      "Metlapilcoatlus mexicanus",
+      "Metlapilcoatlus nummifer",
+      "Metlapilcoatlus occiduus",
+      "Metlapilcoatlus olmec",
+      "Micruroides euryxanthus",
+      "Micrurus browni",
+      "Micrurus diastema",
+      "Micrurus elegans",
+      "Micrurus laticollaris",
+      "Micrurus nigrocinctus",
+      "Micrurus tener",
+      "Mixcoatlus barbouri",
+      "Mixcoatlus browni",
+      "Mixcoatlus melanurus",
+      "Ophryacus smaragdinus",
+      "Ophryacus sphenophrys",
+      "Ophryacus undulatus",
+      "Porthidium dunni",
+      "Porthidium hespere",
+      "Porthidium nasutum",
+      "Porthidium yucatanicum",
+      "Sistrurus tergeminus"
+    ],
+    "supplied_by_institution_ids": [
+      "mx-silanes"
+    ],
+    "epidemiological_note": {
+      "pt": "País com mais espécies na lista (64). Exporta pela Silanes, mas a produtora pública BIRMEX está parada: a oferta documentada depende de uma empresa privada.",
+      "en": "Has the most listed species (64). Exports through Silanes, but the public producer BIRMEX is halted: documented supply rests on one private company."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.gob.mx/cms/uploads/attachment/file/1100843/12-PIES-BIRMEX.pdf",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a16596a5-e87e-40c2-8e34-cea5839849c3",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "MSR",
+    "name": "Montserrat",
+    "name_pt": "Montserrat",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "MTQ",
+    "name": "Martinique",
+    "name_pt": "Martinica",
+    "subregion": "Caribbean",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Bothrops"
+    ],
+    "medically_important_species": [
+      "Bothrops lanceolatus"
+    ],
+    "supplied_by_institution_ids": [
+      "gb-micropharm"
+    ],
+    "epidemiological_note": {
+      "pt": "Uma espécie endêmica, Bothrops lanceolatus, e um único antiveneno específico, feito no Reino Unido.",
+      "en": "One endemic species, Bothrops lanceolatus, and a single specific antivenom, made in the UK."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10976126",
+      "https://ansm.sante.fr/tableau-acces-derogatoire/bothrofav",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "NIC",
+    "name": "Nicaragua",
+    "name_pt": "Nicarágua",
+    "subregion": "Central America",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Agkistrodon",
+      "Bothriechis",
+      "Bothrops",
+      "Cerrophidion",
+      "Crotalus",
+      "Metlapilcoatlus",
+      "Micrurus",
+      "Porthidium"
+    ],
+    "medically_important_species": [
+      "Agkistrodon howardgloydi",
+      "Bothriechis schlegelii",
+      "Bothrops asper",
+      "Cerrophidion wilsoni",
+      "Crotalus simus",
+      "Metlapilcoatlus mexicanus",
+      "Micrurus alleni",
+      "Micrurus nigrocinctus",
+      "Porthidium nasutum",
+      "Porthidium ophryomegas"
+    ],
+    "supplied_by_institution_ids": [
+      "ar-biol",
+      "cr-icp"
+    ],
+    "epidemiological_note": {
+      "pt": "Sem produtor. Abastecido pelo ICP e com produto BIOL licenciado.",
+      "en": "No producer. Supplied by ICP, with a BIOL product licensed."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "PAN",
+    "name": "Panama",
+    "name_pt": "Panamá",
+    "subregion": "Central America",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Atropoides",
+      "Bothriechis",
+      "Bothrops",
+      "Cerrophidion",
+      "Lachesis",
+      "Metlapilcoatlus",
+      "Micrurus",
+      "Porthidium"
+    ],
+    "medically_important_species": [
+      "Atropoides picadoi",
+      "Bothriechis lateralis",
+      "Bothriechis nigroviridis",
+      "Bothriechis schlegelii",
+      "Bothriechis supraciliaris",
+      "Bothrops asper",
+      "Bothrops punctatus",
+      "Cerrophidion sasai",
+      "Lachesis acrochorda",
+      "Lachesis stenophrys",
+      "Metlapilcoatlus mexicanus",
+      "Micrurus alleni",
+      "Micrurus clarki",
+      "Micrurus dissoleucus",
+      "Micrurus dumerilii",
+      "Micrurus mipartitus",
+      "Micrurus nigrocinctus",
+      "Porthidium lansbergii",
+      "Porthidium nasutum"
+    ],
+    "supplied_by_institution_ids": [
+      "ar-biol",
+      "cr-icp"
+    ],
+    "epidemiological_note": {
+      "pt": "Sem produtor. Abastecido pelo ICP e com produto BIOL licenciado. Representantes da Senacyt apresentaram à RELAPA, em 2025, a ideia de iniciar produção.",
+      "en": "No producer. Supplied by ICP, with a BIOL product licensed. Senacyt representatives presented plans to start production to RELAPA in 2025."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6",
+      "https://www.paho.org/en/events/2nd-person-ordinary-meeting-latin-american-network-public-antivenom-manufacturing",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "PER",
+    "name": "Peru",
+    "name_pt": "Peru",
+    "subregion": "South America",
+    "autonomy_status": "producer_partial",
+    "medically_important_genera": [
+      "Bothriechis",
+      "Bothrocophias",
+      "Bothrops",
+      "Crotalus",
+      "Lachesis",
+      "Micrurus"
+    ],
+    "medically_important_species": [
+      "Bothriechis schlegelii",
+      "Bothrocophias andianus",
+      "Bothrocophias hyoprora",
+      "Bothrocophias lojanus",
+      "Bothrocophias microphthalmus",
+      "Bothrops asper",
+      "Bothrops atrox",
+      "Bothrops barnetti",
+      "Bothrops bilineatus",
+      "Bothrops brazili",
+      "Bothrops chloromelas",
+      "Bothrops oligobalius",
+      "Bothrops oligolepis",
+      "Bothrops osbornei",
+      "Bothrops pictus",
+      "Bothrops taeniatus",
+      "Crotalus durissus",
+      "Lachesis muta",
+      "Micrurus annellatus",
+      "Micrurus filiformis",
+      "Micrurus hemprichii",
+      "Micrurus lemniscatus",
+      "Micrurus mipartitus",
+      "Micrurus narduccii",
+      "Micrurus obscurus",
+      "Micrurus remotus",
+      "Micrurus scutiventris",
+      "Micrurus surinamensis"
+    ],
+    "supplied_by_institution_ids": [
+      "cr-icp",
+      "pe-cnpb"
+    ],
+    "epidemiological_note": {
+      "pt": "Produz três antiofídicos sob autorização excepcional, sem soro nacional para Micrurus. Também recebe soro do ICP.",
+      "en": "Makes three snake antivenoms under exceptional authorisation, with no national product for Micrurus. Also receives ICP antivenom."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.paho.org/sites/default/files/body-data/2025/06/17-modi-cnpb_noemisarmiento.pdf",
+      "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "PRI",
+    "name": "Puerto Rico",
+    "name_pt": "Porto Rico",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "PRY",
+    "name": "Paraguay",
+    "name_pt": "Paraguai",
+    "subregion": "South America",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Bothrops",
+      "Crotalus",
+      "Micrurus"
+    ],
+    "medically_important_species": [
+      "Bothrops alternatus",
+      "Bothrops diporus",
+      "Bothrops jararaca",
+      "Bothrops jararacussu",
+      "Bothrops mattogrossensis",
+      "Bothrops moojeni",
+      "Bothrops pubescens",
+      "Crotalus durissus",
+      "Micrurus altirostris",
+      "Micrurus corallinus",
+      "Micrurus frontalis",
+      "Micrurus lemniscatus",
+      "Micrurus pyrrhocryptus"
+    ],
+    "supplied_by_institution_ids": [
+      "ar-biol"
+    ],
+    "epidemiological_note": {
+      "pt": "Sem produção própria. Em 2026 foi anunciado um projeto-piloto com apoio do ICP, da Funed e do Tomás Perón. O Fundo Estratégico da OPAS registra compra de soro contra Micrurus frontalis para o país, sem nomear o fabricante.",
+      "en": "No domestic production. A pilot project backed by ICP, Funed and Tomás Perón was announced in 2026. The PAHO Strategic Fund records a purchase of Micrurus frontalis antivenom for the country, without naming the manufacturer."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.abc.com.py/opinion/2026/08/04/venenos-de-paraguay-antidotos-de-paraguay/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/03-fondoestrategico_noragiron_2.pdf",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "SLV",
+    "name": "El Salvador",
+    "name_pt": "El Salvador",
+    "subregion": "Central America",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Agkistrodon",
+      "Bothriechis",
+      "Cerrophidion",
+      "Crotalus",
+      "Metlapilcoatlus",
+      "Micrurus",
+      "Porthidium"
+    ],
+    "medically_important_species": [
+      "Agkistrodon bilineatus",
+      "Bothriechis thalassinus",
+      "Cerrophidion wilsoni",
+      "Crotalus simus",
+      "Metlapilcoatlus occiduus",
+      "Micrurus nigrocinctus",
+      "Porthidium ophryomegas"
+    ],
+    "supplied_by_institution_ids": [
+      "cr-icp"
+    ],
+    "epidemiological_note": {
+      "pt": "Sem produtor. O ICP é o único fornecedor documentado.",
+      "en": "No producer. ICP is the only documented supplier."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "SPM",
+    "name": "Saint Pierre and Miquelon",
+    "name_pt": "São Pedro e Miquelão",
+    "subregion": "North America",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "SUR",
+    "name": "Suriname",
+    "name_pt": "Suriname",
+    "subregion": "South America",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Bothrops",
+      "Crotalus",
+      "Lachesis",
+      "Micrurus"
+    ],
+    "medically_important_species": [
+      "Bothrops atrox",
+      "Bothrops bilineatus",
+      "Bothrops oligobalius",
+      "Bothrops taeniatus",
+      "Crotalus durissus",
+      "Lachesis muta",
+      "Micrurus collaris",
+      "Micrurus hemprichii",
+      "Micrurus lemniscatus",
+      "Micrurus paraensis",
+      "Micrurus psyches",
+      "Micrurus surinamensis"
+    ],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Sem produtor. A literatura cita apenas “várias fontes de antivenenos polivalentes”, sem nomear fabricantes.",
+      "en": "No producer. The literature mentions only “various sources of polyvalent antivenoms”, naming no manufacturer."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6042683/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "SXM",
+    "name": "Sint Maarten",
+    "name_pt": "Sint Maarten",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "TCA",
+    "name": "Turks and Caicos Islands",
+    "name_pt": "Ilhas Turks e Caicos",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "TTO",
+    "name": "Trinidad and Tobago",
+    "name_pt": "Trinidad e Tobago",
+    "subregion": "Caribbean",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Bothrops",
+      "Lachesis",
+      "Micrurus"
+    ],
+    "medically_important_species": [
+      "Bothrops atrox",
+      "Lachesis muta",
+      "Micrurus circinalis",
+      "Micrurus lemniscatus"
+    ],
+    "supplied_by_institution_ids": [
+      "br-butantan"
+    ],
+    "epidemiological_note": {
+      "pt": "Em 2025 recebeu soros do Butantan. As serpentes peçonhentas ocorrem em Trinidad, não em Tobago.",
+      "en": "Received Butantan antivenoms in 2025. Venomous snakes occur in Trinidad, not Tobago."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.bra1.com.br/geral/id-705805/exportacoes_de_soros_do_butantan_disparam_55__e_alcancam_12_paises",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6042683/",
+      "https://sta.uwi.edu/UWIToday/archive/august_2009/article11.asp",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "URY",
+    "name": "Uruguay",
+    "name_pt": "Uruguai",
+    "subregion": "South America",
+    "autonomy_status": "import_dependent",
+    "medically_important_genera": [
+      "Bothrops",
+      "Crotalus",
+      "Micrurus"
+    ],
+    "medically_important_species": [
+      "Bothrops alternatus",
+      "Bothrops pubescens",
+      "Crotalus durissus",
+      "Micrurus altirostris"
+    ],
+    "supplied_by_institution_ids": [
+      "br-ivb",
+      "ar-anlis",
+      "ar-biol"
+    ],
+    "epidemiological_note": {
+      "pt": "Sem produção atual. Os fornecedores listados vêm de um estudo de 2018; a origem atual precisa de confirmação.",
+      "en": "No current production. The listed suppliers come from a 2018 study; the current source needs confirmation."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8915907",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/03-fondoestrategico_noragiron_2.pdf",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "USA",
+    "name": "United States",
+    "name_pt": "Estados Unidos",
+    "subregion": "North America",
+    "autonomy_status": "producer_partial",
+    "medically_important_genera": [
+      "Agkistrodon",
+      "Crotalus",
+      "Micruroides",
+      "Micrurus",
+      "Sistrurus"
+    ],
+    "medically_important_species": [
+      "Agkistrodon contortrix",
+      "Agkistrodon piscivorus",
+      "Crotalus adamanteus",
+      "Crotalus atrox",
+      "Crotalus cerastes",
+      "Crotalus cerberus",
+      "Crotalus horridus",
+      "Crotalus lepidus",
+      "Crotalus molossus",
+      "Crotalus oreganus",
+      "Crotalus ornatus",
+      "Crotalus pricei",
+      "Crotalus pyrrhus",
+      "Crotalus ruber",
+      "Crotalus scutulatus",
+      "Crotalus stephensi",
+      "Crotalus tigris",
+      "Crotalus viridis",
+      "Crotalus willardi",
+      "Micruroides euryxanthus",
+      "Micrurus fulvius",
+      "Micrurus tener",
+      "Sistrurus catenatus",
+      "Sistrurus miliarius",
+      "Sistrurus tergeminus"
+    ],
+    "supplied_by_institution_ids": [
+      "mx-silanes",
+      "us-btg",
+      "us-pfizer"
+    ],
+    "epidemiological_note": {
+      "pt": "O antiveneno para corais é nacional. O CroFab usa anticorpo feito no Reino Unido e o Anavip é fabricado no México.",
+      "en": "The coral snake antivenin is domestic. CroFab uses antibody made in the UK and Anavip is made in Mexico."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77abd784-3387-420d-abdc-4fe97215d233",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a16596a5-e87e-40c2-8e34-cea5839849c3",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d0f94b4-82ca-37c7-edb0-4f0702cf6c8d",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "VCT",
+    "name": "Saint Vincent and the Grenadines",
+    "name_pt": "São Vicente e Granadinas",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "VEN",
+    "name": "Venezuela",
+    "name_pt": "Venezuela",
+    "subregion": "South America",
+    "autonomy_status": "producer_partial",
+    "medically_important_genera": [
+      "Bothriechis",
+      "Bothrops",
+      "Crotalus",
+      "Lachesis",
+      "Micrurus",
+      "Porthidium"
+    ],
+    "medically_important_species": [
+      "Bothriechis schlegelii",
+      "Bothrops atrox",
+      "Bothrops bilineatus",
+      "Bothrops medusa",
+      "Bothrops oligobalius",
+      "Bothrops taeniatus",
+      "Bothrops venezuelensis",
+      "Crotalus durissus",
+      "Lachesis muta",
+      "Micrurus circinalis",
+      "Micrurus collaris",
+      "Micrurus dissoleucus",
+      "Micrurus dumerilii",
+      "Micrurus hemprichii",
+      "Micrurus isozonus",
+      "Micrurus lemniscatus",
+      "Micrurus mipartitus",
+      "Micrurus obscurus",
+      "Micrurus psyches",
+      "Micrurus remotus",
+      "Micrurus surinamensis",
+      "Porthidium lansbergii"
+    ],
+    "supplied_by_institution_ids": [
+      "ve-biotecfar"
+    ],
+    "epidemiological_note": {
+      "pt": "Um único produtor, com limitações declaradas, e sem soro nacional para Micrurus nem Lachesis no pool.",
+      "en": "A single producer with stated limitations, and no national pool containing Micrurus or Lachesis."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.paho.org/sites/default/files/body-data/2025/06/18-modi-biotecfar_marianacepeda.pdf",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "VGB",
+    "name": "British Virgin Islands",
+    "name_pt": "Ilhas Virgens Britânicas",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  },
+  {
+    "iso3": "VIR",
+    "name": "U.S. Virgin Islands",
+    "name_pt": "Ilhas Virgens Americanas",
+    "subregion": "Caribbean",
+    "autonomy_status": "no_medically_important_snakes",
+    "medically_important_genera": [],
+    "medically_important_species": [],
+    "supplied_by_institution_ids": [],
+    "epidemiological_note": {
+      "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
+      "en": "No medically important snake is attributed to this territory in the WHO platform."
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/3"
+    ]
+  }
+]

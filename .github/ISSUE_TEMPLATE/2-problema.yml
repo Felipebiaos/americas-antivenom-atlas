@@ -1,0 +1,12 @@
+name: Algo não funcionou
+description: Erro no site ou em um script
+title: "Problema: "
+labels: ["problema"]
+body:
+  - type: textarea
+    id: oque
+    attributes: { label: O que você fez e o que aconteceu, description: "Se puder, cole o endereço da página: ele guarda os filtros." }
+    validations: { required: true }
+  - type: input
+    id: onde
+    attributes: { label: Aparelho e navegador }

@@ -1,0 +1,21 @@
+name: Dado novo, errado ou desatualizado
+description: Bula, fabricante, rota de fornecimento, espécie ou país
+title: "Dado: "
+labels: ["dado"]
+body:
+  - type: input
+    id: registro
+    attributes: { label: Qual registro, placeholder: "PoliVal-ICP, Funed, Equador..." }
+    validations: { required: true }
+  - type: textarea
+    id: certo
+    attributes: { label: O que deveria constar }
+    validations: { required: true }
+  - type: input
+    id: fonte
+    attributes: { label: Link da fonte }
+    validations: { required: true }
+  - type: dropdown
+    id: leu
+    attributes: { label: Você leu a fonte?, options: ["Sim, abri e li", "Só achei o link", "Trabalho na instituição"] }
+    validations: { required: true }

@@ -1,0 +1,978 @@
+[
+  {
+    "id": "br-butantan",
+    "name": "Instituto Butantan",
+    "short_name": "Butantan",
+    "country_iso3": "BRA",
+    "city": "São Paulo",
+    "coordinates": [
+      -23.5666,
+      -46.72
+    ],
+    "coordinates_precision": "site",
+    "outside_americas": false,
+    "sector": "public",
+    "founded_year": 1901,
+    "operational_status": "active",
+    "status_evidence_year": 2026,
+    "relapa_member": true,
+    "exports_internationally": true,
+    "supplied_countries_iso3": [
+      "BRA",
+      "TTO"
+    ],
+    "supply_links": [
+      {
+        "iso3": "BRA",
+        "basis": "domestic",
+        "year": 2026,
+        "source_url": "https://www.bra1.com.br/geral/id-705805/exportacoes_de_soros_do_butantan_disparam_55__e_alcancam_12_paises"
+      },
+      {
+        "iso3": "TTO",
+        "basis": "documented_supply",
+        "year": 2025,
+        "source_url": "https://www.bra1.com.br/geral/id-705805/exportacoes_de_soros_do_butantan_disparam_55__e_alcancam_12_paises"
+      }
+    ],
+    "website_url": "https://butantan.gov.br/",
+    "notes": {
+      "pt": "Maior produtor brasileiro. Respondeu por 100% da demanda do Ministério da Saúde enquanto Funed e IVB estiveram parados. Em 2025 exportou soros antibotrópico-laquético e antielapídico para Trinidad e Tobago.",
+      "en": "Largest Brazilian producer. Covered 100% of Ministry of Health demand while Funed and IVB were halted. In 2025 it exported bothropic-lachetic and elapid antivenoms to Trinidad and Tobago."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/en/events/2nd-person-ordinary-meeting-latin-american-network-public-antivenom-manufacturing",
+      "https://www.bra1.com.br/geral/id-705805/exportacoes_de_soros_do_butantan_disparam_55__e_alcancam_12_paises"
+    ]
+  },
+  {
+    "id": "br-ivb",
+    "name": "Instituto Vital Brazil",
+    "short_name": "Vital Brazil (IVB)",
+    "country_iso3": "BRA",
+    "city": "Niterói",
+    "coordinates": [
+      -22.9069,
+      -43.097
+    ],
+    "coordinates_precision": "site",
+    "outside_americas": false,
+    "sector": "public",
+    "founded_year": 1919,
+    "operational_status": "active",
+    "status_evidence_year": 2026,
+    "relapa_member": true,
+    "exports_internationally": true,
+    "supplied_countries_iso3": [
+      "BRA",
+      "URY"
+    ],
+    "supply_links": [
+      {
+        "iso3": "BRA",
+        "basis": "domestic",
+        "year": 2026,
+        "source_url": "https://atribunarj.com.br/materia/instituto-vital-brazil-retoma-producao-de-soros-e-fabrica-150-mil-ampolas"
+      },
+      {
+        "iso3": "URY",
+        "basis": "documented_supply",
+        "year": 2018,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8915907"
+      }
+    ],
+    "website_url": "https://www.vitalbrazil.rj.gov.br/",
+    "notes": {
+      "pt": "Retomou a produção em 2025, após nova certificação da Anvisa: mais de 25 mil ampolas até fev/2026 e meta de cerca de 150 mil em 2026. O uso no Uruguai é evidência de 2018, anterior à retomada.",
+      "en": "Resumed production in 2025 after a new Anvisa certificate: over 25,000 vials by Feb 2026, with a 2026 target of about 150,000. Use in Uruguay is 2018 evidence, before the restart."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/en/events/2nd-person-ordinary-meeting-latin-american-network-public-antivenom-manufacturing",
+      "https://atribunarj.com.br/materia/instituto-vital-brazil-retoma-producao-de-soros-e-fabrica-150-mil-ampolas",
+      "https://alfob.org.br/instituto-vital-brazil-retoma-fabricacao-de-soros-com-estimativa-de-produzir-150-mil-ampolas-em-2026/",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/09-visita_ivb-directoriaindustrial_camilacosta.pdf"
+    ]
+  },
+  {
+    "id": "br-funed",
+    "name": "Fundação Ezequiel Dias",
+    "short_name": "Funed",
+    "country_iso3": "BRA",
+    "city": "Belo Horizonte",
+    "coordinates": [
+      -19.93,
+      -43.986
+    ],
+    "coordinates_precision": "city",
+    "outside_americas": false,
+    "sector": "public",
+    "founded_year": 1907,
+    "operational_status": "partial_gmp_upgrade",
+    "status_evidence_year": 2026,
+    "relapa_member": true,
+    "exports_internationally": false,
+    "supplied_countries_iso3": [
+      "BRA"
+    ],
+    "supply_links": [
+      {
+        "iso3": "BRA",
+        "basis": "domestic",
+        "year": 2026,
+        "source_url": "https://www.funed.mg.gov.br/2026/12/destaque/nota-oficial/"
+      }
+    ],
+    "website_url": "https://www.funed.mg.gov.br/",
+    "notes": {
+      "pt": "Parada desde 2016, retomou em março de 2025. Primeiro lote (cerca de 8 mil ampolas de antibotrópico) concluído em nov/2025. Em dez/2026 o contrato de compra com o Ministério da Saúde ainda não estava formalizado.",
+      "en": "Halted since 2016, resumed in March 2025. First batch (about 8,000 bothropic vials) finished in Nov 2025. As of Dec 2026 the purchase contract with the Ministry of Health was still not signed."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/en/events/2nd-person-ordinary-meeting-latin-american-network-public-antivenom-manufacturing",
+      "https://www.funed.mg.gov.br/2026/12/destaque/nota-oficial/"
+    ]
+  },
+  {
+    "id": "br-cppi",
+    "name": "Centro de Produção e Pesquisa de Imunobiológicos",
+    "short_name": "CPPI",
+    "country_iso3": "BRA",
+    "city": "Piraquara",
+    "coordinates": [
+      -25.45,
+      -49.1015
+    ],
+    "coordinates_precision": "city",
+    "outside_americas": false,
+    "sector": "public",
+    "founded_year": 1987,
+    "operational_status": "inactive_historical",
+    "status_evidence_year": 2025,
+    "relapa_member": true,
+    "exports_internationally": false,
+    "supplied_countries_iso3": [],
+    "supply_links": [],
+    "website_url": null,
+    "notes": {
+      "pt": "Sem produção de soros em planta própria desde 2005. Manteve atividades por parcerias (Butantan 2005–2013; produção compartilhada 2014–2017). Há contrato de terceirização com a Funed em andamento, sem lote de antibotrópico confirmado.",
+      "en": "No antivenom production in its own plant since 2005. Kept activity through partnerships (Butantan 2005–2013; shared production 2014–2017). An outsourcing contract with Funed is under way, with no confirmed bothropic batch."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/en/events/2nd-person-ordinary-meeting-latin-american-network-public-antivenom-manufacturing",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/13-modi-cppi_ericksonmoura.pdf"
+    ]
+  },
+  {
+    "id": "ar-anlis",
+    "name": "Instituto Nacional de Producción de Biológicos, ANLIS “Dr. Carlos G. Malbrán”",
+    "short_name": "ANLIS Malbrán (INPB)",
+    "country_iso3": "ARG",
+    "city": "Buenos Aires",
+    "coordinates": [
+      -34.642,
+      -58.3897
+    ],
+    "coordinates_precision": "site",
+    "outside_americas": false,
+    "sector": "public",
+    "founded_year": 1893,
+    "operational_status": "active",
+    "status_evidence_year": 2026,
+    "relapa_member": true,
+    "exports_internationally": true,
+    "supplied_countries_iso3": [
+      "ARG",
+      "URY"
+    ],
+    "supply_links": [
+      {
+        "iso3": "ARG",
+        "basis": "domestic",
+        "year": 2026,
+        "source_url": "https://periferia.com.ar/innovacion/el-malbran-aumento-un-50-la-produccion-de-antivenenos-ante-la-llegada-de-el-nino/"
+      },
+      {
+        "iso3": "URY",
+        "basis": "documented_supply",
+        "year": 2018,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8915907"
+      }
+    ],
+    "website_url": "https://www.argentina.gob.ar/salud/anlis",
+    "notes": {
+      "pt": "Aumentou a produção de antivenenos em 50% em 2026 (5.400 unidades extras) por causa do El Niño. O ano 1893 é o da origem institucional; o edificio atual é de 1916.",
+      "en": "Raised antivenom output by 50% in 2026 (5,400 extra units) ahead of El Niño. 1893 is the institutional origin; the current building opened in 1916."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/en/events/2nd-person-ordinary-meeting-latin-american-network-public-antivenom-manufacturing",
+      "https://periferia.com.ar/innovacion/el-malbran-aumento-un-50-la-produccion-de-antivenenos-ante-la-llegada-de-el-nino/",
+      "https://www.argentina.gob.ar/node/266618",
+      "https://www.argentina.gob.ar/node/469704"
+    ]
+  },
+  {
+    "id": "ar-tomas-peron",
+    "name": "Instituto Biológico “Dr. Tomás Perón”",
+    "short_name": "Tomás Perón",
+    "country_iso3": "ARG",
+    "city": "La Plata",
+    "coordinates": [
+      -34.9039,
+      -57.9851
+    ],
+    "coordinates_precision": "city",
+    "outside_americas": false,
+    "sector": "public",
+    "founded_year": 1947,
+    "operational_status": "active",
+    "status_evidence_year": 2025,
+    "relapa_member": true,
+    "exports_internationally": false,
+    "supplied_countries_iso3": [
+      "ARG"
+    ],
+    "supply_links": [
+      {
+        "iso3": "ARG",
+        "basis": "domestic",
+        "year": 2025,
+        "source_url": "https://www.paho.org/sites/default/files/body-data/2025/06/12-modi-ibtomasperon_pabloabrahamovich.pdf"
+      }
+    ],
+    "website_url": null,
+    "notes": {
+      "pt": "Produtor da Província de Buenos Aires. O registro é provincial, o que limita a venda ao resto do país; lotes só circulam fora com liberação da ANMAT.",
+      "en": "Run by Buenos Aires Province. Its registration is provincial, which limits sales elsewhere in the country; batches leave the province only with ANMAT release."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://www.paho.org/en/events/2nd-person-ordinary-meeting-latin-american-network-public-antivenom-manufacturing",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/12-modi-ibtomasperon_pabloabrahamovich.pdf",
+      "https://www.gba.gob.ar/node/51743"
+    ]
+  },
+  {
+    "id": "ar-biol",
+    "name": "Instituto Biológico Argentino S.A.I.C. (BIOL)",
+    "short_name": "BIOL",
+    "country_iso3": "ARG",
+    "city": "Buenos Aires",
+    "coordinates": [
+      -34.6083,
+      -58.3712
+    ],
+    "coordinates_precision": "city",
+    "outside_americas": false,
+    "sector": "private",
+    "founded_year": 1908,
+    "operational_status": "active",
+    "status_evidence_year": 2023,
+    "relapa_member": false,
+    "exports_internationally": true,
+    "supplied_countries_iso3": [
+      "ARG",
+      "BOL",
+      "PRY",
+      "GTM",
+      "NIC",
+      "PAN",
+      "HND",
+      "URY"
+    ],
+    "supply_links": [
+      {
+        "iso3": "ARG",
+        "basis": "domestic",
+        "year": 2023,
+        "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+      },
+      {
+        "iso3": "BOL",
+        "basis": "registration",
+        "year": 2023,
+        "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+      },
+      {
+        "iso3": "PRY",
+        "basis": "registration",
+        "year": 2023,
+        "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+      },
+      {
+        "iso3": "GTM",
+        "basis": "registration",
+        "year": 2023,
+        "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+      },
+      {
+        "iso3": "NIC",
+        "basis": "registration",
+        "year": 2023,
+        "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+      },
+      {
+        "iso3": "PAN",
+        "basis": "registration",
+        "year": 2023,
+        "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+      },
+      {
+        "iso3": "HND",
+        "basis": "registration",
+        "year": 2023,
+        "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+      },
+      {
+        "iso3": "URY",
+        "basis": "documented_supply",
+        "year": 2018,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8915907"
+      }
+    ],
+    "website_url": null,
+    "notes": {
+      "pt": "Produtor privado e exportador. A base da OMS registra produtos licenciados em sete países, inclusive formulações específicas para a América Central.",
+      "en": "Private producer and exporter. The WHO database records products licensed in seven countries, including formulations made for Central America."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8915907",
+      "https://ri.conicet.gov.ar/bitstreams/777a147e-e9df-4050-8e92-bdd6e6cae864/download"
+    ]
+  },
+  {
+    "id": "bo-inlasa",
+    "name": "Instituto Nacional de Laboratorios de Salud “Néstor Morales Villazón”",
+    "short_name": "INLASA",
+    "country_iso3": "BOL",
+    "city": "La Paz",
+    "coordinates": [
+      -16.5087,
+      -68.1175
+    ],
+    "coordinates_precision": "site",
+    "outside_americas": false,
+    "sector": "public",
+    "founded_year": null,
+    "operational_status": "active",
+    "status_evidence_year": 2025,
+    "relapa_member": true,
+    "exports_internationally": false,
+    "supplied_countries_iso3": [
+      "BOL"
+    ],
+    "supply_links": [
+      {
+        "iso3": "BOL",
+        "basis": "domestic",
+        "year": 2019,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067"
+      }
+    ],
+    "website_url": "https://inlasa.gob.bo/",
+    "notes": {
+      "pt": "Produz antivenenos em jumentos desde 2000, de uso exclusivo na Bolívia. Participou da reunião RELAPA de 2025 como produtor; volume recente não confirmado.",
+      "en": "Has produced antivenoms in donkeys since 2000, used only in Bolivia. Took part in the 2025 RELAPA meeting as a producer; recent output not confirmed."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/en/events/2nd-person-ordinary-meeting-latin-american-network-public-antivenom-manufacturing"
+    ]
+  },
+  {
+    "id": "co-ins",
+    "name": "Instituto Nacional de Salud",
+    "short_name": "INS Colombia",
+    "country_iso3": "COL",
+    "city": "Bogotá",
+    "coordinates": [
+      4.6415,
+      -74.0942
+    ],
+    "coordinates_precision": "site",
+    "outside_americas": false,
+    "sector": "public",
+    "founded_year": 1917,
+    "operational_status": "active",
+    "status_evidence_year": 2026,
+    "relapa_member": true,
+    "exports_internationally": false,
+    "supplied_countries_iso3": [
+      "COL"
+    ],
+    "supply_links": [
+      {
+        "iso3": "COL",
+        "basis": "domestic",
+        "year": 2026,
+        "source_url": "https://www.edicionmedica.com.co/secciones/gestion/colombia-primer-pais-de-america-latina-en-implementar-protocolo-de-la-oms-contra-la-resistencia-antimicrobiana-7145"
+      }
+    ],
+    "website_url": "https://www.ins.gov.co/",
+    "notes": {
+      "pt": "Produziu mais de 27 mil frascos em 2025. O próprio INS calculou queda de cerca de 45% na capacidade entre 2023 e 2026 frente a 2019–2022; uma nova planta está em projeto.",
+      "en": "Made over 27,000 vials in 2025. INS itself estimated a capacity drop of about 45% in 2023–2026 versus 2019–2022; a new plant is planned."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/en/events/2nd-person-ordinary-meeting-latin-american-network-public-antivenom-manufacturing",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/24-modii-ins_dianapaiva.pdf",
+      "https://www.lafm.com.co/sociedad/antivenenos-ins-instituto-nacional-salud-colombia-produccion-riesgo-420533",
+      "https://www.edicionmedica.com.co/secciones/gestion/colombia-primer-pais-de-america-latina-en-implementar-protocolo-de-la-oms-contra-la-resistencia-antimicrobiana-7145"
+    ]
+  },
+  {
+    "id": "co-probiol",
+    "name": "Laboratorios Probiol",
+    "short_name": "Probiol",
+    "country_iso3": "COL",
+    "city": "Bogotá",
+    "coordinates": [
+      4.6534,
+      -74.0836
+    ],
+    "coordinates_precision": "city",
+    "outside_americas": false,
+    "sector": "private",
+    "founded_year": null,
+    "operational_status": "inactive_historical",
+    "status_evidence_year": 2026,
+    "relapa_member": false,
+    "exports_internationally": false,
+    "supplied_countries_iso3": [],
+    "supply_links": [],
+    "website_url": null,
+    "notes": {
+      "pt": "Consta na base da OMS (dados de 2023), mas em 2026 o INVIMA declarou que a empresa não está autorizada a fabricar e que o produto é fraudulento. Mantido no atlas só como alerta.",
+      "en": "Listed in the WHO database (2023 data), but in 2026 INVIMA stated the company is not authorised to manufacture and the product is fraudulent. Kept in the atlas only as a warning."
+    },
+    "regulatory_alert": {
+      "pt": "INVIMA, Alerta 175-2026: produto fraudulento, sem registro sanitário vigente nem autorização de fabricação.",
+      "en": "INVIMA Alert 175-2026: fraudulent product, with no valid registration or manufacturing authorisation.",
+      "url": "https://www.invima.gov.co/alertas-sanitarias/suero-antiofidico-polivalente-liofilizado-probiol-inmunoglobulina-equina-concentrada-purificada-liofilizada-para-maxima"
+    },
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6",
+      "https://www.invima.gov.co/alertas-sanitarias/suero-antiofidico-polivalente-liofilizado-probiol-inmunoglobulina-equina-concentrada-purificada-liofilizada-para-maxima"
+    ]
+  },
+  {
+    "id": "cr-icp",
+    "name": "Instituto Clodomiro Picado, Universidad de Costa Rica",
+    "short_name": "Clodomiro Picado (ICP)",
+    "country_iso3": "CRI",
+    "city": "San José (Vázquez de Coronado)",
+    "coordinates": [
+      9.9836,
+      -84.0133
+    ],
+    "coordinates_precision": "site",
+    "outside_americas": false,
+    "sector": "public",
+    "founded_year": 1970,
+    "operational_status": "active",
+    "status_evidence_year": 2025,
+    "relapa_member": true,
+    "exports_internationally": true,
+    "supplied_countries_iso3": [
+      "CRI",
+      "PAN",
+      "HND",
+      "GTM",
+      "NIC",
+      "SLV",
+      "PER",
+      "ECU",
+      "BLZ",
+      "LCA",
+      "COL"
+    ],
+    "supply_links": [
+      {
+        "iso3": "CRI",
+        "basis": "domestic",
+        "year": 2025,
+        "source_url": "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html"
+      },
+      {
+        "iso3": "PAN",
+        "basis": "documented_supply",
+        "year": 2025,
+        "source_url": "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html"
+      },
+      {
+        "iso3": "HND",
+        "basis": "documented_supply",
+        "year": 2025,
+        "source_url": "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html"
+      },
+      {
+        "iso3": "GTM",
+        "basis": "documented_supply",
+        "year": 2025,
+        "source_url": "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html"
+      },
+      {
+        "iso3": "NIC",
+        "basis": "documented_supply",
+        "year": 2025,
+        "source_url": "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html"
+      },
+      {
+        "iso3": "SLV",
+        "basis": "documented_supply",
+        "year": 2025,
+        "source_url": "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html"
+      },
+      {
+        "iso3": "PER",
+        "basis": "documented_supply",
+        "year": 2025,
+        "source_url": "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html"
+      },
+      {
+        "iso3": "ECU",
+        "basis": "documented_supply",
+        "year": 2025,
+        "source_url": "https://www.paho.org/sites/default/files/body-data/2025/06/15-modi-inspi_jocelyncalderon.pdf"
+      },
+      {
+        "iso3": "BLZ",
+        "basis": "documented_supply",
+        "year": 2019,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067"
+      },
+      {
+        "iso3": "LCA",
+        "basis": "documented_supply",
+        "year": 2019,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067"
+      },
+      {
+        "iso3": "COL",
+        "basis": "documented_supply",
+        "year": null,
+        "source_url": "https://crhoy.com/ciencia/todo-sobre-el-suero-antiofidico-instituto-clodomiro-picado-explica-su-produccion-y-modo-de-accion/"
+      }
+    ],
+    "website_url": "https://icp.ucr.ac.cr/",
+    "notes": {
+      "pt": "Principal fornecedor da América Central e principal origem do soro importado pelo Equador. Também produz antivenenos para a África.",
+      "en": "Main supplier to Central America and the main source of Ecuador's imported antivenom. Also makes antivenoms for Africa."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/en/events/2nd-person-ordinary-meeting-latin-american-network-public-antivenom-manufacturing",
+      "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/15-modi-inspi_jocelyncalderon.pdf",
+      "https://crhoy.com/ciencia/todo-sobre-el-suero-antiofidico-instituto-clodomiro-picado-explica-su-produccion-y-modo-de-accion/"
+    ]
+  },
+  {
+    "id": "ec-inspi",
+    "name": "Instituto Nacional de Investigación en Salud Pública “Dr. Leopoldo Izquieta Pérez”",
+    "short_name": "INSPI",
+    "country_iso3": "ECU",
+    "city": "Guayaquil",
+    "coordinates": [
+      -2.1827,
+      -79.8913
+    ],
+    "coordinates_precision": "site",
+    "outside_americas": false,
+    "sector": "public",
+    "founded_year": 2012,
+    "operational_status": "inactive_historical",
+    "status_evidence_year": 2025,
+    "relapa_member": true,
+    "exports_internationally": false,
+    "supplied_countries_iso3": [],
+    "supply_links": [],
+    "website_url": null,
+    "notes": {
+      "pt": "O antecessor produzia desde 1981. A produção parou entre 2012 e 2014 por falta de BPF, e em 2025 o instituto ainda reestruturava o serpentário para uma futura retomada.",
+      "en": "Its predecessor produced from 1981. Production stopped between 2012 and 2014 over GMP failures, and in 2025 the institute was still rebuilding its serpentarium for a future restart."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/en/events/2nd-person-ordinary-meeting-latin-american-network-public-antivenom-manufacturing",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/15-modi-inspi_jocelyncalderon.pdf"
+    ]
+  },
+  {
+    "id": "mx-birmex",
+    "name": "Laboratorios de Biológicos y Reactivos de México S.A. de C.V.",
+    "short_name": "BIRMEX",
+    "country_iso3": "MEX",
+    "city": "Ciudad de México",
+    "coordinates": [
+      19.4498,
+      -99.1822
+    ],
+    "coordinates_precision": "city",
+    "outside_americas": false,
+    "sector": "public",
+    "founded_year": null,
+    "operational_status": "inactive_historical",
+    "status_evidence_year": 2026,
+    "relapa_member": false,
+    "exports_internationally": false,
+    "supplied_countries_iso3": [],
+    "supply_links": [],
+    "website_url": "https://birmex.gob.mx/",
+    "notes": {
+      "pt": "Fabricou antivenenos por décadas. A linha foi suspensa por medida de segurança da COFEPRIS (sem produção em 2022); o relatório de 2025–2026 descreve um projeto de reativação com horizonte em 2029.",
+      "en": "Made antivenoms for decades. The line was suspended by a COFEPRIS safety measure (no production in 2022); the 2025–2026 report describes a reactivation project aimed at 2029."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://datos.birmex.gob.mx/wp-content/uploads/2023/05/Avance-y-Resultados-2022-BIRMEX.pdf",
+      "https://www.gob.mx/cms/uploads/attachment/file/1100843/12-PIES-BIRMEX.pdf",
+      "https://www.paho.org/en/panaftosa/relapa"
+    ]
+  },
+  {
+    "id": "mx-silanes",
+    "name": "Laboratorios Silanes / Instituto Bioclon",
+    "short_name": "Silanes / Bioclon",
+    "country_iso3": "MEX",
+    "city": "Toluca",
+    "coordinates": [
+      19.2925,
+      -99.6569
+    ],
+    "coordinates_precision": "city",
+    "outside_americas": false,
+    "sector": "private",
+    "founded_year": 1943,
+    "operational_status": "active",
+    "status_evidence_year": 2026,
+    "relapa_member": false,
+    "exports_internationally": true,
+    "supplied_countries_iso3": [
+      "MEX",
+      "USA",
+      "GUF",
+      "CAN"
+    ],
+    "supply_links": [
+      {
+        "iso3": "MEX",
+        "basis": "domestic",
+        "year": 2023,
+        "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+      },
+      {
+        "iso3": "USA",
+        "basis": "registration",
+        "year": 2026,
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a16596a5-e87e-40c2-8e34-cea5839849c3"
+      },
+      {
+        "iso3": "GUF",
+        "basis": "documented_supply",
+        "year": 2020,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7589911/"
+      },
+      {
+        "iso3": "CAN",
+        "basis": "documented_supply",
+        "year": 2025,
+        "source_url": "https://cumming.ucalgary.ca/sites/default/files/teams/127/CPT%20Pearl%20Rattlesnake%20Antivenom.pdf"
+      }
+    ],
+    "website_url": "https://www.silanes.com.mx/",
+    "notes": {
+      "pt": "Fabrica o Anavip vendido nos EUA (bula FDA de 2026) e o Antivipmyn Tri usado na Guiana Francesa. Com a BIRMEX parada, é o produtor mexicano com oferta documentada. O ano 1943 é o da Silanes.",
+      "en": "Makes the Anavip sold in the US (2026 FDA label) and the Antivipmyn Tri used in French Guiana. With BIRMEX halted, it is the Mexican producer with documented supply. 1943 refers to Silanes."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a16596a5-e87e-40c2-8e34-cea5839849c3",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7589911/",
+      "https://cumming.ucalgary.ca/sites/default/files/teams/127/CPT%20Pearl%20Rattlesnake%20Antivenom.pdf",
+      "https://www.pharmacompass.com/pharma-services/api-manufacturing-services/laboratorios-silanes"
+    ]
+  },
+  {
+    "id": "mx-inosan",
+    "name": "Inosan Biopharma",
+    "short_name": "Inosan",
+    "country_iso3": "MEX",
+    "city": "Ciudad de México",
+    "coordinates": [
+      19.4291,
+      -99.153
+    ],
+    "coordinates_precision": "site",
+    "outside_americas": false,
+    "sector": "private",
+    "founded_year": null,
+    "operational_status": "active",
+    "status_evidence_year": 2023,
+    "relapa_member": false,
+    "exports_internationally": false,
+    "supplied_countries_iso3": [],
+    "supply_links": [],
+    "website_url": null,
+    "notes": {
+      "pt": "Fabrica no México, mas os produtos listados pela OMS cobrem serpentes da África, do Oriente Médio e da Europa. Não encontramos soro registrado para serpentes americanas.",
+      "en": "Manufactures in Mexico, but the products listed by WHO cover snakes of Africa, the Middle East and Europe. We found no registered antivenom for American snakes."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6",
+      "https://mexicobusiness.news/health/news/antibody-based-solutions-address-rare-health-issues"
+    ]
+  },
+  {
+    "id": "pe-cnpb",
+    "name": "Centro Nacional de Producción y Bienes Estratégicos de Salud Pública, INS",
+    "short_name": "CNPB / INS Peru",
+    "country_iso3": "PER",
+    "city": "Lima (Chorrillos)",
+    "coordinates": [
+      -12.1826,
+      -77.0167
+    ],
+    "coordinates_precision": "site",
+    "outside_americas": false,
+    "sector": "public",
+    "founded_year": null,
+    "operational_status": "partial_gmp_upgrade",
+    "status_evidence_year": 2025,
+    "relapa_member": true,
+    "exports_internationally": false,
+    "supplied_countries_iso3": [
+      "PER"
+    ],
+    "supply_links": [
+      {
+        "iso3": "PER",
+        "basis": "domestic",
+        "year": 2025,
+        "source_url": "https://www.paho.org/sites/default/files/body-data/2025/06/17-modi-cnpb_noemisarmiento.pdf"
+      }
+    ],
+    "website_url": "https://www.gob.pe/ins",
+    "notes": {
+      "pt": "Produz, mas a planta não cumpre BPF: os lotes saem com autorização excepcional do regulador. A reforma tinha início previsto para o segundo semestre de 2025.",
+      "en": "Producing, but the plant does not meet GMP: batches are released under exceptional authorisation. Renovation was expected to start in late 2025."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/en/events/2nd-person-ordinary-meeting-latin-american-network-public-antivenom-manufacturing",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/17-modi-cnpb_noemisarmiento.pdf"
+    ]
+  },
+  {
+    "id": "ve-biotecfar",
+    "name": "BIOTECFAR, Facultad de Farmacia, Universidad Central de Venezuela",
+    "short_name": "BIOTECFAR",
+    "country_iso3": "VEN",
+    "city": "Caracas",
+    "coordinates": [
+      10.4902,
+      -66.8917
+    ],
+    "coordinates_precision": "site",
+    "outside_americas": false,
+    "sector": "public",
+    "founded_year": null,
+    "operational_status": "partial_gmp_upgrade",
+    "status_evidence_year": 2025,
+    "relapa_member": true,
+    "exports_internationally": false,
+    "supplied_countries_iso3": [
+      "VEN"
+    ],
+    "supply_links": [
+      {
+        "iso3": "VEN",
+        "basis": "domestic",
+        "year": 2025,
+        "source_url": "https://www.paho.org/sites/default/files/body-data/2025/06/18-modi-biotecfar_marianacepeda.pdf"
+      }
+    ],
+    "website_url": null,
+    "notes": {
+      "pt": "Único produtor venezuelano, com cerca de 10 mil unidades de antiofídico por ano declaradas em 2025 e limites de infraestrutura e financiamento. Em mar/2026 houve denúncia de soro falsificado em circulação.",
+      "en": "Venezuela's only producer, reporting about 10,000 snake antivenom units a year in 2025 amid infrastructure and funding limits. Counterfeit antivenom in circulation was reported in Mar 2026."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067",
+      "https://www.paho.org/en/events/2nd-person-ordinary-meeting-latin-american-network-public-antivenom-manufacturing",
+      "https://www.paho.org/sites/default/files/body-data/2025/06/18-modi-biotecfar_marianacepeda.pdf",
+      "https://www.elnacional.com/2026/03/denuncian-circulacion-de-suero-antiofidico-falsificado-en-venezuela/"
+    ]
+  },
+  {
+    "id": "us-btg",
+    "name": "BTG International Inc. (SERB Pharmaceuticals)",
+    "short_name": "BTG / SERB (CroFab)",
+    "country_iso3": "USA",
+    "city": "West Conshohocken, PA",
+    "coordinates": [
+      40.0687,
+      -75.3128
+    ],
+    "coordinates_precision": "city",
+    "outside_americas": false,
+    "sector": "private",
+    "founded_year": null,
+    "operational_status": "active",
+    "status_evidence_year": 2026,
+    "relapa_member": false,
+    "exports_internationally": true,
+    "supplied_countries_iso3": [
+      "USA",
+      "CAN"
+    ],
+    "supply_links": [
+      {
+        "iso3": "USA",
+        "basis": "domestic",
+        "year": 2026,
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77abd784-3387-420d-abdc-4fe97215d233"
+      },
+      {
+        "iso3": "CAN",
+        "basis": "documented_supply",
+        "year": 2025,
+        "source_url": "https://cumming.ucalgary.ca/sites/default/files/teams/127/CPT%20Pearl%20Rattlesnake%20Antivenom.pdf"
+      }
+    ],
+    "website_url": "https://serb.com/",
+    "notes": {
+      "pt": "Titular do CroFab nos EUA. A bula informa que o anticorpo é fabricado pela Protherics UK (Reino Unido): produto “americano” com insumo importado. A SERB comprou a BTG em 2021.",
+      "en": "US licence holder of CroFab. The label shows the antibody is made by Protherics UK: an “American” product with an imported active ingredient. SERB acquired BTG in 2021."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77abd784-3387-420d-abdc-4fe97215d233",
+      "https://cumming.ucalgary.ca/sites/default/files/teams/127/CPT%20Pearl%20Rattlesnake%20Antivenom.pdf",
+      "https://serb.com/news/serb-completes-acquisition-of-btg-specialty-pharmaceuticals-to-create-a-global-leader-in-critical-care-medicines/",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "us-pfizer",
+    "name": "Wyeth Pharmaceuticals LLC (Pfizer)",
+    "short_name": "Pfizer / Wyeth",
+    "country_iso3": "USA",
+    "city": "Kalamazoo, MI",
+    "coordinates": [
+      42.2917,
+      -85.5872
+    ],
+    "coordinates_precision": "city",
+    "outside_americas": false,
+    "sector": "private",
+    "founded_year": null,
+    "operational_status": "active",
+    "status_evidence_year": 2022,
+    "relapa_member": false,
+    "exports_internationally": false,
+    "supplied_countries_iso3": [
+      "USA"
+    ],
+    "supply_links": [
+      {
+        "iso3": "USA",
+        "basis": "domestic",
+        "year": 2022,
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d0f94b4-82ca-37c7-edb0-4f0702cf6c8d"
+      }
+    ],
+    "website_url": "https://www.pfizer.com/",
+    "notes": {
+      "pt": "Titular do antiveneno para corais norte-americanas (bula de nov/2022). A bula lista a Pharmacia & Upjohn como fabricante; a posição no mapa, em Kalamazoo, é aproximada.",
+      "en": "Licence holder of the North American coral snake antivenin (label of Nov 2022). The label lists Pharmacia & Upjohn as manufacturer; the Kalamazoo map position is approximate."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d0f94b4-82ca-37c7-edb0-4f0702cf6c8d",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
+    ]
+  },
+  {
+    "id": "gb-micropharm",
+    "name": "MicroPharm Ltd",
+    "short_name": "MicroPharm",
+    "country_iso3": "GBR",
+    "city": "Newcastle Emlyn",
+    "coordinates": [
+      52.039,
+      -4.4689
+    ],
+    "coordinates_precision": "city",
+    "outside_americas": true,
+    "sector": "private",
+    "founded_year": null,
+    "operational_status": "active",
+    "status_evidence_year": 2023,
+    "relapa_member": false,
+    "exports_internationally": true,
+    "supplied_countries_iso3": [
+      "MTQ"
+    ],
+    "supply_links": [
+      {
+        "iso3": "MTQ",
+        "basis": "documented_supply",
+        "year": 2023,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10976126"
+      }
+    ],
+    "website_url": "https://www.micropharm.co.uk/",
+    "notes": {
+      "pt": "Fora das Américas, mas indispensável: é o fabricante do BothroFAV, o antiveneno específico usado na Martinica. A literatura relata lotes usados até o fim de uma validade de 10 anos por falta de produção regular.",
+      "en": "Outside the Americas but essential: it makes BothroFAV, the specific antivenom used in Martinique. The literature reports batches used up to a 10-year shelf-life for lack of regular production."
+    },
+    "regulatory_alert": null,
+    "last_verified": "2026-12-29",
+    "source_urls": [
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10976126",
+      "https://ansm.sante.fr/tableau-acces-derogatoire/bothrofav"
+    ]
+  }
+]
