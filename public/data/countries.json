@@ -12,6 +12,7 @@
       "Crotalus durissus"
     ],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Uma única espécie, a cascavel endêmica de Aruba (tratada pela OMS como Crotalus durissus). Fornecedor de antiveneno não identificado.",
       "en": "A single species, the endemic Aruba rattlesnake (treated by WHO as Crotalus durissus). Antivenom supplier not identified."
@@ -31,6 +32,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -72,6 +74,7 @@
       "ar-tomas-peron",
       "ar-biol"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Dois produtores públicos (ANLIS e Tomás Perón) e um privado exportador (BIOL).",
       "en": "Two public producers (ANLIS and Tomás Perón) and one private exporter (BIOL)."
@@ -93,6 +96,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -111,6 +115,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -129,6 +134,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -147,6 +153,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -183,6 +190,7 @@
     "supplied_by_institution_ids": [
       "cr-icp"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Depende do ICP (Costa Rica), único fornecedor documentado.",
       "en": "Depends on ICP (Costa Rica), the only documented supplier."
@@ -203,6 +211,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -253,6 +262,7 @@
       "ar-biol",
       "bo-inlasa"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "O INLASA cobre Bothrops, Crotalus e Lachesis, mas não encontramos soro nacional para Micrurus. O BIOL também é licenciado no país.",
       "en": "INLASA covers Bothrops, Crotalus and Lachesis, but we found no national antivenom for Micrurus. BIOL is also licensed there."
@@ -328,6 +338,7 @@
       "br-ivb",
       "br-funed"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Quatro laboratórios públicos, três com produção recente. O Butantan foi fornecedor único por anos; Funed e IVB voltaram a produzir em 2025.",
       "en": "Four public laboratories, three with recent production. Butantan was the sole supplier for years; Funed and IVB resumed production in 2025."
@@ -350,6 +361,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -379,6 +391,7 @@
       "mx-silanes",
       "us-btg"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Sem produtor. Em 2025, Alberta e Saskatchewan passaram a recomendar o Antivipmyn no lugar do CroFab.",
       "en": "No producer. In 2025 Alberta and Saskatchewan switched their recommendation from CroFab to Antivipmyn."
@@ -398,6 +411,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "A OMS não lista viperídeos nem elapídeos terrestres de importância médica no Chile.",
       "en": "WHO lists no medically important vipers or terrestrial elapids in Chile."
@@ -460,6 +474,7 @@
       "co-ins",
       "cr-icp"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "O INS é o produtor público, com capacidade em queda. Há relato de importação de PoliVal-ICP liofilizado.",
       "en": "INS is the public producer, with falling capacity. Imports of lyophilised PoliVal-ICP have been reported."
@@ -515,6 +530,7 @@
     "supplied_by_institution_ids": [
       "cr-icp"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Autossuficiente via ICP, que também abastece boa parte da América Central.",
       "en": "Self-sufficient through ICP, which also supplies much of Central America."
@@ -535,6 +551,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -553,6 +570,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -571,6 +589,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -589,6 +608,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -607,6 +627,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -661,6 +682,7 @@
     "supplied_by_institution_ids": [
       "cr-icp"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Já foi produtor (1981 a 2012–2014). Hoje importa, principalmente da Costa Rica.",
       "en": "A former producer (1981 to 2012–2014). It now imports, mainly from Costa Rica."
@@ -681,6 +703,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -699,6 +722,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -717,6 +741,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -735,6 +760,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -785,6 +811,7 @@
       "ar-biol",
       "cr-icp"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Sem produtor. Abastecido pelo ICP e com produto BIOL licenciado.",
       "en": "No producer. Supplied by ICP, with a BIOL product licensed."
@@ -824,6 +851,7 @@
     "supplied_by_institution_ids": [
       "mx-silanes"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Usa o Antivipmyn Tri, fabricado no México. Há relatos de interrupção no fornecimento.",
       "en": "Uses Antivipmyn Tri, made in Mexico. Supply interruptions have been reported."
@@ -863,6 +891,7 @@
       "Micrurus surinamensis"
     ],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Sem produtor. A literatura não informa qual antiveneno está disponível: lacuna de informação, não prova de ausência.",
       "en": "No producer. The literature does not state which antivenom is available: an information gap, not proof of absence."
@@ -912,6 +941,7 @@
       "ar-biol",
       "cr-icp"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Sem produtor. Abastecido pelo ICP e com produto BIOL licenciado.",
       "en": "No producer. Supplied by ICP, with a BIOL product licensed."
@@ -932,6 +962,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -950,6 +981,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -968,6 +1000,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -992,6 +1025,7 @@
     "supplied_by_institution_ids": [
       "cr-icp"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Uma espécie endêmica, Bothrops caribbaeus. Usa o PoliVal-ICP, que a cobre de forma paraespecífica.",
       "en": "One endemic species, Bothrops caribbaeus. Uses PoliVal-ICP, which covers it paraspecifically."
@@ -1012,6 +1046,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -1110,6 +1145,7 @@
     "supplied_by_institution_ids": [
       "mx-silanes"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "País com mais espécies na lista (64). Exporta pela Silanes, mas a produtora pública BIRMEX está parada: a oferta documentada depende de uma empresa privada.",
       "en": "Has the most listed species (64). Exports through Silanes, but the public producer BIRMEX is halted: documented supply rests on one private company."
@@ -1131,6 +1167,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -1155,6 +1192,7 @@
     "supplied_by_institution_ids": [
       "gb-micropharm"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Uma espécie endêmica, Bothrops lanceolatus, e um único antiveneno específico, feito no Reino Unido.",
       "en": "One endemic species, Bothrops lanceolatus, and a single specific antivenom, made in the UK."
@@ -1198,6 +1236,7 @@
       "ar-biol",
       "cr-icp"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Sem produtor. Abastecido pelo ICP e com produto BIOL licenciado.",
       "en": "No producer. Supplied by ICP, with a BIOL product licensed."
@@ -1250,6 +1289,7 @@
       "ar-biol",
       "cr-icp"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Sem produtor. Abastecido pelo ICP e com produto BIOL licenciado. Representantes da Senacyt apresentaram à RELAPA, em 2025, a ideia de iniciar produção.",
       "en": "No producer. Supplied by ICP, with a BIOL product licensed. Senacyt representatives presented plans to start production to RELAPA in 2025."
@@ -1310,6 +1350,7 @@
       "cr-icp",
       "pe-cnpb"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Produz três antiofídicos sob autorização excepcional, sem soro nacional para Micrurus. Também recebe soro do ICP.",
       "en": "Makes three snake antivenoms under exceptional authorisation, with no national product for Micrurus. Also receives ICP antivenom."
@@ -1330,6 +1371,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -1367,6 +1409,12 @@
     ],
     "supplied_by_institution_ids": [
       "ar-biol"
+    ],
+    "unattributed_supply": [
+      {
+        "species": "Micrurus frontalis",
+        "source_url": "https://www.paho.org/sites/default/files/body-data/2025/06/03-fondoestrategico_noragiron_2.pdf"
+      }
     ],
     "epidemiological_note": {
       "pt": "Sem produção própria. Em 2026 foi anunciado um projeto-piloto com apoio do ICP, da Funed e do Tomás Perón. O Fundo Estratégico da OPAS registra compra de soro contra Micrurus frontalis para o país, sem nomear o fabricante.",
@@ -1407,6 +1455,7 @@
     "supplied_by_institution_ids": [
       "cr-icp"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Sem produtor. O ICP é o único fornecedor documentado.",
       "en": "No producer. ICP is the only documented supplier."
@@ -1427,6 +1476,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -1463,6 +1513,7 @@
       "Micrurus surinamensis"
     ],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Sem produtor. A literatura cita apenas “várias fontes de antivenenos polivalentes”, sem nomear fabricantes.",
       "en": "No producer. The literature mentions only “various sources of polyvalent antivenoms”, naming no manufacturer."
@@ -1483,6 +1534,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -1501,6 +1553,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -1530,6 +1583,7 @@
     "supplied_by_institution_ids": [
       "br-butantan"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Em 2025 recebeu soros do Butantan. As serpentes peçonhentas ocorrem em Trinidad, não em Tobago.",
       "en": "Received Butantan antivenoms in 2025. Venomous snakes occur in Trinidad, not Tobago."
@@ -1564,6 +1618,7 @@
       "ar-anlis",
       "ar-biol"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Sem produção atual. Os fornecedores listados vêm de um estudo de 2018; a origem atual precisa de confirmação.",
       "en": "No current production. The listed suppliers come from a 2018 study; the current source needs confirmation."
@@ -1620,6 +1675,7 @@
       "us-btg",
       "us-pfizer"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "O antiveneno para corais é nacional. O CroFab usa anticorpo feito no Reino Unido e o Anavip é fabricado no México.",
       "en": "The coral snake antivenin is domestic. CroFab uses antibody made in the UK and Anavip is made in Mexico."
@@ -1641,6 +1697,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -1691,6 +1748,7 @@
     "supplied_by_institution_ids": [
       "ve-biotecfar"
     ],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Um único produtor, com limitações declaradas, e sem soro nacional para Micrurus nem Lachesis no pool.",
       "en": "A single producer with stated limitations, and no national pool containing Micrurus or Lachesis."
@@ -1711,6 +1769,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."
@@ -1729,6 +1788,7 @@
     "medically_important_genera": [],
     "medically_important_species": [],
     "supplied_by_institution_ids": [],
+    "unattributed_supply": [],
     "epidemiological_note": {
       "pt": "Nenhuma serpente de importância médica atribuída a este território na plataforma da OMS.",
       "en": "No medically important snake is attributed to this territory in the WHO platform."

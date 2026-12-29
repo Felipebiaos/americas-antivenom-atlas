@@ -28,6 +28,8 @@ Regra usada para o pool de imunização: bula > levantamento OPAS/RELAPA (2019) 
 - [ ] **Guiana, Suriname e Aruba.** Nenhum fornecedor identificado em fonte pública. Perguntar aos ministérios da saúde.
 - [ ] **ICP → Colômbia.** Fonte jornalística sem data confirmada.
 - [ ] **ICP → Belize e Santa Lúcia.** Evidência de 2018–2019; confirmar situação atual.
+- [ ] **Rotas sem soro nomeado.** Em `supply_links`, `antivenom_ids: null` quer dizer que a fonte não diz qual soro foi enviado. As análises consideram então todos os soros do fabricante, o que pode superestimar a cobertura (IVB e ANLIS no Uruguai).
+- [ ] **ICP na América Central.** Os soros por destino vêm do registro na base da OMS (2023) e do artigo da OPAS (2019), que fala do polivalente. Confirmar se o anticoral chega à Guatemala, a El Salvador, a Belize e ao Equador.
 - [ ] **BIOL.** Registros vêm da base da OMS (2023). Confirmar vigência com ANMAT e com os reguladores de cada país.
 - [ ] **IVB.** Conferir se a produção de 2026 alcançou a meta e quais antiofídicos tiveram lote liberado.
 - [ ] **Funed.** Desde a retomada, só o antibotrópico tem lote confirmado; os outros quatro soros têm registro histórico.

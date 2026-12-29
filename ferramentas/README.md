@@ -13,6 +13,6 @@ Scripts em Node.js, sem dependências além das do projeto.
 
 Sem comando próprio:
 
-- `testa_validador.mjs`: aplica 15 erros de propósito e confirma que o validador reprova todos.
+- `testa_validador.mjs`: aplica 18 erros de propósito e confirma que o validador reprova todos.
 - `confere_gerados.mjs`: falha se um arquivo gerado estiver desatualizado.
 - `build_geo.mjs`: refaz a geometria a partir do Natural Earth.

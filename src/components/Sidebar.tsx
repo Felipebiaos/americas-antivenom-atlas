@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import { institutionCoverage, nativeCountries, taxonGaps, type Atlas } from "../lib/data";
 import { useT, type Key } from "../lib/i18n";
+import { metricLegend, type Fill } from "../lib/metric";
 import { activeFilterCount, clearedFilters, type AppState } from "../lib/state";
 import { AUTONOMY, STATUSES } from "../types/schema";
 import { PinGlyph, Sp, Toggle } from "./ui";
@@ -12,7 +13,7 @@ function Group({ title, children }: { title: string; children: React.ReactNode }
   return <fieldset className="mt-5"><legend className="mb-2 text-sm font-semibold">{title}</legend><div className="flex flex-wrap gap-1.5">{children}</div></fieldset>;
 }
 
-export function Sidebar({ atlas, state, patch, shown }: { atlas: Atlas; state: AppState; patch: (p: Partial<AppState>) => void; shown: number }) {
+export function Sidebar({ atlas, state, patch, shown, plain }: { plain: boolean; atlas: Atlas; state: AppState; patch: (p: Partial<AppState>) => void; shown: number }) {
   const { t, lang } = useT();
   const { taxon } = state;
   const summary = useMemo(() => taxon ? {
@@ -50,7 +51,7 @@ export function Sidebar({ atlas, state, patch, shown }: { atlas: Atlas; state: A
           return (
             <button key={a} type="button" aria-pressed={on} onClick={() => patch({ autonomy: flip(state.autonomy, a) })}
               className={`flex w-full items-center gap-2.5 rounded-md px-2 py-1.5 text-left text-sm hover:bg-hover ${on ? "bg-hover font-semibold" : ""} ${state.autonomy.length && !on ? "text-muted" : ""}`}>
-              <span className={`swatch swatch-${a}`} aria-hidden /><span className="grow">{t(a)}</span><span className="tabular-nums">{n}</span>
+              {!plain && <span className={`swatch swatch-${a}`} aria-hidden />}<span className="grow">{t(a)}</span><span className="tabular-nums">{n}</span>
             </button>
           );
         })}
@@ -73,9 +74,9 @@ export function Sidebar({ atlas, state, patch, shown }: { atlas: Atlas; state: A
   );
 }
 
-export function MapLegend({ taxon, selection }: Pick<AppState, "taxon" | "selection">) {
+export function MapLegend({ taxon, selection, metric, fills }: Pick<AppState, "taxon" | "selection" | "metric"> & { fills: Map<string, Fill> }) {
   const { t } = useT();
-  const rows: [React.ReactNode, Key][] = [];
+  const rows: [React.ReactNode, Key][] = metricLegend(metric, fills).map(([cls, key]) => [<span className={`swatch fill-${cls}`} />, key]);
   if (taxon) rows.push([<span className="grid size-6 place-items-center"><span className="pin pin-public pin-active pin-static pin-homologous" /></span>, "homologous"], [<span className="grid size-6 place-items-center"><span className="pin pin-public pin-active pin-static pin-hetero" /></span>, "para"], [<span className="grid size-6 place-items-center"><span className="pin pin-public pin-active pin-static pin-unconfirmed" /></span>, "unconfirmed"], [<span className="mx-1 size-4 rounded-sm border-2 border-ink bg-hover" />, "native"]);
   if (selection) rows.push([<span className="w-6 border-t-[3px] border-route" />, "arcSupply"], [<span className="w-6 border-t-[3px] border-dashed border-route" />, "arcReg"]);
   if (!rows.length) return null;
