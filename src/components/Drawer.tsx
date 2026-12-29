@@ -89,7 +89,7 @@ function InstitutionPanel({ i, ...p }: { i: Institution } & Props) {
     <H>{t("suppliesTo")}</H>
     {i.supply_links.length ? <ul className="text-sm">{i.supply_links.map((l) => {
       const c = p.atlas.country.get(l.iso3)!;
-      return <li key={l.iso3} className="flex items-baseline justify-between gap-3 border-b border-line py-1.5 last:border-0"><button type="button" className="link text-left" onClick={() => p.patch({ selection: { type: "country", id: l.iso3 } })}>{lang === "pt" ? c.name_pt : c.name}</button><ExtLink href={l.source_url} className="text-right text-xs text-muted underline decoration-dotted underline-offset-2">{t(l.basis)}, {l.year ?? t("undated")}</ExtLink></li>;
+      return <li key={l.iso3} className="flex items-baseline justify-between gap-3 border-b border-line py-1.5 last:border-0"><span><button type="button" className="link text-left" onClick={() => p.patch({ selection: { type: "country", id: l.iso3 } })}>{lang === "pt" ? c.name_pt : c.name}</button>{l.antivenom_ids && <span className="block text-xs text-muted">{l.antivenom_ids.map((a) => p.atlas.antivenom.get(a)!.commercial_name).join(", ")}</span>}</span><ExtLink href={l.source_url} className="shrink-0 text-right text-xs text-muted underline decoration-dotted underline-offset-2">{t(l.basis)}, {l.year ?? t("undated")}</ExtLink></li>;
     })}</ul> : <p className="text-sm text-muted">{t("noRoutes")}</p>}
     <H>{t(i.operational_status === "inactive_historical" ? "productsHistorical" : "products")} ({products.length})</H>
     {products.length ? <div className="space-y-2">{products.map((a) => <ProductCard key={a.id + (p.state.taxon ?? "")} a={a} {...p} />)}</div> : <p className="text-sm text-muted">{t("noProducts")}</p>}

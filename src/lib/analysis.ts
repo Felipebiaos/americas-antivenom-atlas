@@ -9,12 +9,12 @@ import { bestCoverage, genusOf, matchesTaxon, productCoverage, productsFor, type
 export const TIERS = ["pool", "cross", "genus", "gap"] as const;
 export type Tier = (typeof TIERS)[number];
 
-export function speciesTier(products: Antivenom[], species: string): Tier {
+export function speciesTier(products: Antivenom[], species: string, unattributed: string[] = []): Tier {
   const best = bestCoverage(products.map((a) => productCoverage(a, species)));
-  if (best === "homologous") return "pool";
+  if (best === "homologous" || unattributed.includes(species)) return "pool";
   if (best) return "cross";
   const genus = genusOf(species);
-  return products.some((a) => a.target_genera.includes(genus) || productCoverage(a, genus)) ? "genus" : "gap";
+  return unattributed.some((s) => genusOf(s) === genus) || products.some((a) => a.target_genera.includes(genus) || productCoverage(a, genus)) ? "genus" : "gap";
 }
 
 export interface Scope {
@@ -37,7 +37,7 @@ export function countryCoverage(atlas: Atlas, c: Country, scope: Scope): Country
   const products = suppliers.flatMap((i) => productsFor(atlas, i.id, c.iso3)).filter(scope.accepts);
   const species: Record<Tier, string[]> = { pool: [], cross: [], genus: [], gap: [] };
   const list = c.medically_important_species.filter((s) => !scope.taxon || matchesTaxon(s, scope.taxon));
-  if (suppliers.length) for (const s of list) species[speciesTier(products, s)].push(s);
+  if (suppliers.length) for (const s of list) species[speciesTier(products, s, c.unattributed_supply.map((u) => u.species))].push(s);
   return { country: c, species, total: list.length, suppliers };
 }
 

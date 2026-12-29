@@ -2,7 +2,7 @@
 
 **Quem produz, quem abastece e quem depende de soro antiofídico nas Américas, com a fonte de cada informação.**
 
-![Mapa das Américas colorido pela autonomia de cada país, com os produtores de soro marcados.](docs/mapa.jpg)
+![Mapa das Américas colorido pela autonomia de cada país, com os produtores de soro marcados.](docs/mapa.png)
 
 > Não use para decisão clínica. Em caso de picada, procure atendimento de emergência.
 
@@ -10,6 +10,8 @@ O atlas cruza 55 países e territórios, 20 fabricantes e 44 soros. Cada registr
 
 - **Mapa.** Autonomia de cada país, produtores e rotas de fornecimento nos dois sentidos.
 - **Busca por espécie.** Digite *Lachesis muta* e veja quem tem esse veneno no pool e onde falta cobertura.
+- **Análises.** Quanto das espécies de cada país os soros citam, de quem os países dependem e que fabricante cita cada espécie.
+- **Simulador.** Retire um produtor e veja quem perde cobertura.
 - **Comparador.** Até três soros lado a lado: anticorpo, refrigeração, registro e pool.
 - **Tabela.** Tudo filtrável, com CSV e JSON. O link guarda os filtros.
 
@@ -21,6 +23,12 @@ Situação verificada em 29/12/2026:
 - 8 deles têm um único fornecedor externo documentado. Se ele parar, não há plano B conhecido.
 - O Instituto Clodomiro Picado, da Costa Rica, abastece 8 dos 17.
 - Para Guiana, Suriname e Aruba não achamos nenhum fornecedor em fonte pública. É falta de informação, não prova de que não haja soro.
+
+![Barras com a parcela das espécies de cada país citada nos soros, ao lado do alcance de cada fabricante.](docs/analises.png)
+
+- Em 10 dos 23 países com fornecedor conhecido, os soros citam por nome menos da metade das espécies. Não citada não quer dizer sem efeito: muitas bulas falam só do gênero.
+- Na Venezuela, 14 das 22 espécies são de gêneros para os quais não achamos soro documentado.
+- Se o Clodomiro Picado parasse, 5 países ficariam sem nenhum fornecedor documentado, inclusive a própria Costa Rica.
 
 ## Como rodar
 

@@ -12,6 +12,7 @@ const CASES = [
   ["fornecedor faltando no país", "countries", (d) => { by(d, "iso3", "BRA").supplied_by_institution_ids.pop(); }],
   ["dependente marcado como produtor", "countries", (d) => { by(d, "iso3", "ECU").autonomy_status = "producer_exporter"; }],
   ["data impossível", "countries", (d) => { d[3].last_verified = "2026-13-40"; }],
+  ["compra sem fabricante e sem fonte", "countries", (d) => { by(d, "iso3", "PRY").unattributed_supply[0].source_url = ""; }],
   ["setor fora da lista", "institutions", (d) => { d[0].sector = "publico"; }],
   ["rota para país desconhecido", "institutions", (d) => { d[0].supplied_countries_iso3.push("ZZZ"); }],
   ["registro sem fonte", "institutions", (d) => { d[0].source_urls = []; }],

@@ -3,7 +3,9 @@ import { AUTONOMY, SECTORS, STATUSES, type Autonomy, type Institution, type Oper
 import { institutionCoverage, type Atlas, type Coverage } from "./data";
 import type { Lang } from "./i18n";
 
-export type View = "map" | "table";
+export type View = "map" | "analysis" | "table";
+export const METRICS = ["autonomy", "cited", "suppliers"] as const;
+export type Metric = (typeof METRICS)[number];
 export type Table = "institutions" | "antivenoms" | "countries";
 export type Theme = "light" | "dark";
 export type Presentation = "liquid" | "lyophilized";
@@ -13,12 +15,15 @@ export interface AppState {
   lang: Lang; theme: Theme; view: View; table: Table;
   sector: Sector[]; status: OperationalStatus[]; presentation: Presentation[]; autonomy: Autonomy[];
   exports: boolean | null; taxon: string | null; selection: Selection; compare: string[];
+  metric: Metric;
+  /** Produtores retirados na simulação de parada. */
+  off: string[];
 }
 
 export const MAX_COMPARE = 3;
 const defaults = (): AppState => ({
   lang: "pt", theme: window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light", view: "map", table: "institutions",
-  sector: [], status: [], presentation: [], autonomy: [], exports: null, taxon: null, selection: null, compare: [],
+  sector: [], status: [], presentation: [], autonomy: [], exports: null, taxon: null, selection: null, compare: [], metric: "autonomy", off: [],
 });
 
 const pick = <T extends string>(raw: string | null, allowed: readonly T[]) => (raw?.split(",") ?? []).filter((v): v is T => (allowed as readonly string[]).includes(v));
@@ -31,12 +36,13 @@ export function parseState(search: string, atlas: Atlas): AppState {
   const taxon = q.get("taxon");
   return {
     lang: one(q.get("lang"), ["pt", "en"] as const, d.lang), theme: one(q.get("theme"), ["light", "dark"] as const, d.theme),
-    view: one(q.get("view"), ["map", "table"] as const, d.view), table: one(q.get("table"), ["institutions", "antivenoms", "countries"] as const, d.table),
+    view: one(q.get("view"), ["map", "analysis", "table"] as const, d.view), table: one(q.get("table"), ["institutions", "antivenoms", "countries"] as const, d.table),
     sector: pick(q.get("sector"), SECTORS), status: pick(q.get("status"), STATUSES), autonomy: pick(q.get("autonomy"), AUTONOMY),
     presentation: pick(q.get("pres"), ["liquid", "lyophilized"] as const),
     exports: q.get("exports") === "yes" ? true : q.get("exports") === "no" ? false : null,
     taxon: taxon && atlas.taxa.some((t) => t.name === taxon) ? taxon : null, selection,
     compare: [...new Set(q.get("compare")?.split(",") ?? [])].filter((x) => atlas.antivenom.has(x)).slice(0, MAX_COMPARE),
+    metric: one(q.get("color"), METRICS, d.metric), off: [...new Set(q.get("off")?.split(",") ?? [])].filter((x) => atlas.institution.get(x)?.supply_links.length),
   };
 }
 
@@ -47,6 +53,7 @@ export function serializeState(s: AppState): string {
   put("sector", s.sector.join(","), !s.sector.length); put("status", s.status.join(","), !s.status.length); put("pres", s.presentation.join(","), !s.presentation.length); put("autonomy", s.autonomy.join(","), !s.autonomy.length);
   put("exports", s.exports ? "yes" : "no", s.exports === null); put("taxon", s.taxon ?? "", !s.taxon);
   if (s.selection) q.set("sel", `${s.selection.type === "institution" ? "i" : "c"}:${s.selection.id}`);
+  put("color", s.metric, s.metric === d.metric); put("off", s.off.join(","), !s.off.length);
   put("compare", s.compare.join(","), !s.compare.length);
   return q.toString().replaceAll("%2C", ",").replaceAll("%3A", ":");
 }

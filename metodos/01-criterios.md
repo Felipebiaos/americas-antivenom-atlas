@@ -19,6 +19,8 @@ Uma rota (`supply_links`) precisa de uma destas bases, com ano e link:
 
 Quando a fonte nomeia o soro, ele entra em `antivenom_ids`. Quando não nomeia, o campo fica `null` e as análises consideram todos os soros do fabricante.
 
+Compra documentada sem nome do fabricante não vira rota: entra em `unattributed_supply`, no país, e conta nas análises de cobertura.
+
 Rota não quer dizer estoque disponível hoje. Falta de rota não prova que o país esteja sem soro.
 
 ## Status da instituição
@@ -39,6 +41,21 @@ Produto com alerta de autoridade sanitária fica no atlas como aviso, em `regula
 | `producer_partial` | Há produtor, mas também importação, limitação declarada ou gênero sem soro nacional |
 | `import_dependent` | Nenhum produtor em atividade |
 | `no_medically_important_snakes` | A OMS não atribui ao território nenhuma espécie de importância médica |
+
+## Análises
+
+Cada espécie de um país cai em uma categoria, conforme os soros dos fornecedores documentados para aquele país:
+
+| Categoria | O que quer dizer |
+|---|---|
+| No pool | O veneno da espécie está no pool de algum soro |
+| Cobertura cruzada declarada | Alegação do fabricante ou evidência publicada |
+| Só o gênero é contemplado | Algum soro cobre outra espécie do gênero, ou indica o gênero, sem citar esta |
+| Nenhum soro para o gênero | Nada documentado para o gênero naquele país |
+
+- País sem fornecedor identificado fica fora das porcentagens.
+- O simulador retira o produtor e refaz a conta. Ele não prevê quem assumiria a demanda nem considera volume, porque não há dado público comparável.
+- Porcentagem de espécies não é porcentagem de acidentes. Uma espécie rara pesa igual à mais comum.
 
 ## Quando as fontes discordam
 

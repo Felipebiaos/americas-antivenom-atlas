@@ -55,6 +55,8 @@ for (const c of countries) {
   if (c.autonomy_status.startsWith("producer") && !own.length) err(w, "marcado como produtor sem produtor ativo");
   if (c.autonomy_status === "import_dependent" && own.length) err(w, "marcado como dependente mas tem produtor ativo");
   if (c.autonomy_status === "producer_exporter" && !own.some((i) => i.exports_internationally)) err(w, "marcado como exportador sem exportador");
+  if (!Array.isArray(c.unattributed_supply)) err(w, "unattributed_supply deve ser lista");
+  else c.unattributed_supply.forEach((u) => { BINOMIAL.test(u.species) || err(w, `binômio inválido: ${u.species}`); isUrl(u.source_url) || err(w, `compra de ${u.species} sem fonte`); });
   text(w, "epidemiological_note", c.epidemiological_note); trace(w, c);
 }
 for (const i of institutions) {

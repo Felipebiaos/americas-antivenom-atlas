@@ -80,7 +80,7 @@ export function productsFor(atlas: Atlas, institutionId: string, iso3: string): 
 
 /** Países onde o táxon ocorre e nenhum fornecedor documentado declara cobertura para ele. */
 export const taxonGaps = (atlas: Atlas, taxon: string) =>
-  nativeCountries(atlas, taxon).filter((c) => !c.supplied_by_institution_ids.some((id) => productsFor(atlas, id, c.iso3).some((a) => productCoverage(a, taxon))));
+  nativeCountries(atlas, taxon).filter((c) => !c.unattributed_supply.some((u) => matchesTaxon(u.species, taxon)) && !c.supplied_by_institution_ids.some((id) => productsFor(atlas, id, c.iso3).some((a) => productCoverage(a, taxon))));
 
 /** Fração dos campos verificáveis que têm valor. */
 export function completeness(r: Institution | Antivenom): { filled: number; total: number } {

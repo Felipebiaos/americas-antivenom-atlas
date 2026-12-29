@@ -57,7 +57,7 @@ export function TableView({ atlas, state, patch, visible }: { atlas: Atlas; stat
         <button type="button" className="btn" disabled={!cur.length} onClick={() => download(`antivenom-atlas-${state.table}.csv`, toCsv(cur), "text/csv")}>{t("exportCsv")}</button>
         <button type="button" className="btn" disabled={!cur.length} onClick={() => download(`antivenom-atlas-${state.table}.json`, JSON.stringify(cur, null, 2), "application/json")}>{t("exportJson")}</button>
       </div>
-      <div className={`min-h-0 grow overflow-auto ${state.compare.length ? "pb-28" : "pb-16 lg:pb-0"}`}>
+      <div className={`relative min-h-0 grow overflow-auto ${state.compare.length ? "pb-28" : "pb-16 lg:pb-0"}`}>
         {!cur.length ? <p className="p-6 text-muted">{t("noneMatch")}</p>
           : state.table === "institutions" ? <Grid key="i" cols={iCols} rows={inst} id={(r) => r.id} open={(r) => patch({ selection: { type: "institution", id: r.id } })} />
           : state.table === "antivenoms" ? <Grid key="a" cols={aCols} rows={prods} id={(r) => r.id} open={(r) => patch({ selection: { type: "institution", id: r.institution_id } })} />

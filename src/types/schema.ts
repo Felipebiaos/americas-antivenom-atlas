@@ -21,6 +21,8 @@ export interface Country {
   /** Espécies de importância médica (1ª e 2ª categorias) atribuídas ao país pela OMS. */
   medically_important_species: string[];
   supplied_by_institution_ids: string[];
+  /** Soro que chega ao país segundo uma fonte que não nomeia o fabricante. */
+  unattributed_supply: { species: string; source_url: string }[];
   epidemiological_note: LocalText;
   last_verified: string;
   source_urls: string[];
