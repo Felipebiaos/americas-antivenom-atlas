@@ -4,6 +4,8 @@
 
 ![Mapa das Américas colorido pela autonomia de cada país, com os produtores de soro marcados.](docs/mapa.png)
 
+**[Abrir o atlas](https://felipebiaos.github.io/americas-antivenom-atlas/)**
+
 > Não use para decisão clínica. Em caso de picada, procure atendimento de emergência.
 
 O atlas cruza 55 países e territórios, 20 fabricantes e 44 soros. Cada registro tem link de fonte e data de verificação. O que não foi confirmado fica vazio e entra numa [lista pública de pendências](DATA_AUDIT_TODO.md).
