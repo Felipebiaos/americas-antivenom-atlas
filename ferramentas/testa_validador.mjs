@@ -16,6 +16,8 @@ const CASES = [
   ["rota para país desconhecido", "institutions", (d) => { d[0].supplied_countries_iso3.push("ZZZ"); }],
   ["registro sem fonte", "institutions", (d) => { d[0].source_urls = []; }],
   ["rota sem fonte", "institutions", (d) => { d[0].supply_links[1].source_url = ""; }],
+  ["rota com soro de outro fabricante", "institutions", (d) => { by(d, "id", "cr-icp").supply_links[1].antivenom_ids = ["br-butantan-sab"]; }],
+  ["rota com lista de soros vazia", "institutions", (d) => { by(d, "id", "cr-icp").supply_links[1].antivenom_ids = []; }],
   ["ano como texto", "institutions", (d) => { d[0].founded_year = "1901"; }],
   ["soro de instituição inexistente", "antivenoms", (d) => { d[0].institution_id = "nope"; }],
   ["espécie no pool e na cobertura cruzada", "antivenoms", (d) => { d[0].immunizing_pool.push("Bothrops atrox"); }],

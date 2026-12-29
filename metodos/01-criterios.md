@@ -17,6 +17,8 @@ Uma rota (`supply_links`) precisa de uma destas bases, com ano e link:
 | `registration` | Registro sanitário no país de destino |
 | `documented_supply` | Compra, exportação ou uso relatado por fabricante, OPAS, regulador, artigo ou imprensa |
 
+Quando a fonte nomeia o soro, ele entra em `antivenom_ids`. Quando não nomeia, o campo fica `null` e as análises consideram todos os soros do fabricante.
+
 Rota não quer dizer estoque disponível hoje. Falta de rota não prova que o país esteja sem soro.
 
 ## Status da instituição

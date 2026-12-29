@@ -70,6 +70,11 @@ for (const i of institutions) {
   if (i.supply_links.map((l) => l.iso3).sort().join() !== [...i.supplied_countries_iso3].sort().join()) err(w, "supply_links não espelha supplied_countries_iso3");
   for (const l of i.supply_links) {
     oneOf(w, "basis", l.basis, E.basis); year(w, "supply year", l.year); isUrl(l.source_url) || err(w, `rota ${l.iso3} sem fonte`);
+    if (l.antivenom_ids !== null) {
+      uniq(w, `rota ${l.iso3}: antivenom_ids`, l.antivenom_ids);
+      if (!l.antivenom_ids?.length) err(w, `rota ${l.iso3}: antivenom_ids vazio (use null se a fonte não nomeia o soro)`);
+      l.antivenom_ids?.forEach((a) => antivenoms.some((x) => x.id === a && x.institution_id === i.id) || err(w, `rota ${l.iso3}: soro ${a} não é desta instituição`));
+    }
     if ((l.basis === "domestic") !== (l.iso3 === i.country_iso3)) err(w, `rota ${l.iso3}: "domestic" só vale para o próprio país`);
   }
   if (i.exports_internationally !== i.supplied_countries_iso3.some((c) => c !== i.country_iso3)) err(w, "exports_internationally incoerente com as rotas");

@@ -71,9 +71,16 @@ export const institutionCoverage = (atlas: Atlas, id: string, taxon: string) =>
 export const nativeCountries = (atlas: Atlas, taxon: string) =>
   atlas.countries.filter((c) => c.medically_important_species.some((s) => matchesTaxon(s, taxon)));
 
+/** Soros que chegam ao país por esse fornecedor: os que a fonte nomeia ou, se ela não nomeia, todos. */
+export function productsFor(atlas: Atlas, institutionId: string, iso3: string): Antivenom[] {
+  const all = atlas.productsOf.get(institutionId) ?? [];
+  const named = atlas.institution.get(institutionId)?.supply_links.find((l) => l.iso3 === iso3)?.antivenom_ids;
+  return named ? all.filter((a) => named.includes(a.id)) : all;
+}
+
 /** Países onde o táxon ocorre e nenhum fornecedor documentado declara cobertura para ele. */
 export const taxonGaps = (atlas: Atlas, taxon: string) =>
-  nativeCountries(atlas, taxon).filter((c) => !c.supplied_by_institution_ids.some((id) => institutionCoverage(atlas, id, taxon)));
+  nativeCountries(atlas, taxon).filter((c) => !c.supplied_by_institution_ids.some((id) => productsFor(atlas, id, c.iso3).some((a) => productCoverage(a, taxon))));
 
 /** Fração dos campos verificáveis que têm valor. */
 export function completeness(r: Institution | Antivenom): { filled: number; total: number } {

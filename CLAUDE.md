@@ -7,6 +7,7 @@ Vale para qualquer modelo. Leia também [CONTRIBUTING.md](CONTRIBUTING.md) e [me
 - Nunca invente data, URL, espécie, fornecedor ou número. Sem fonte lida, o campo é `null` e entra em `ferramentas/audit_manual.md`.
 - `public/data/` é a fonte da verdade. Nenhum dado biológico ou geográfico fica escrito em componente React.
 - `DATA_AUDIT_TODO.md` e `fontes/por-pais.md` são gerados. Não edite à mão.
+- Rota nova em `supply_links`: preencha `antivenom_ids` com os soros que a fonte nomeia, ou `null`.
 - "Não citada" é diferente de "não coberta". Não transforme falta de informação em conclusão.
 
 ## Código

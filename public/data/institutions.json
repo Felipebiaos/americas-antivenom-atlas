@@ -26,12 +26,17 @@
         "iso3": "BRA",
         "basis": "domestic",
         "year": 2026,
+        "antivenom_ids": null,
         "source_url": "https://www.bra1.com.br/geral/id-705805/exportacoes_de_soros_do_butantan_disparam_55__e_alcancam_12_paises"
       },
       {
         "iso3": "TTO",
         "basis": "documented_supply",
         "year": 2025,
+        "antivenom_ids": [
+          "br-butantan-sabl",
+          "br-butantan-sae"
+        ],
         "source_url": "https://www.bra1.com.br/geral/id-705805/exportacoes_de_soros_do_butantan_disparam_55__e_alcancam_12_paises"
       }
     ],
@@ -75,12 +80,14 @@
         "iso3": "BRA",
         "basis": "domestic",
         "year": 2026,
+        "antivenom_ids": null,
         "source_url": "https://atribunarj.com.br/materia/instituto-vital-brazil-retoma-producao-de-soros-e-fabrica-150-mil-ampolas"
       },
       {
         "iso3": "URY",
         "basis": "documented_supply",
         "year": 2018,
+        "antivenom_ids": null,
         "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8915907"
       }
     ],
@@ -125,6 +132,7 @@
         "iso3": "BRA",
         "basis": "domestic",
         "year": 2026,
+        "antivenom_ids": null,
         "source_url": "https://www.funed.mg.gov.br/2026/12/destaque/nota-oficial/"
       }
     ],
@@ -201,12 +209,14 @@
         "iso3": "ARG",
         "basis": "domestic",
         "year": 2026,
+        "antivenom_ids": null,
         "source_url": "https://periferia.com.ar/innovacion/el-malbran-aumento-un-50-la-produccion-de-antivenenos-ante-la-llegada-de-el-nino/"
       },
       {
         "iso3": "URY",
         "basis": "documented_supply",
         "year": 2018,
+        "antivenom_ids": null,
         "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8915907"
       }
     ],
@@ -251,6 +261,7 @@
         "iso3": "ARG",
         "basis": "domestic",
         "year": 2025,
+        "antivenom_ids": null,
         "source_url": "https://www.paho.org/sites/default/files/body-data/2025/06/12-modi-ibtomasperon_pabloabrahamovich.pdf"
       }
     ],
@@ -300,48 +311,70 @@
         "iso3": "ARG",
         "basis": "domestic",
         "year": 2023,
+        "antivenom_ids": null,
         "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
       },
       {
         "iso3": "BOL",
         "basis": "registration",
         "year": 2023,
+        "antivenom_ids": [
+          "ar-biol-pol"
+        ],
         "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
       },
       {
         "iso3": "PRY",
         "basis": "registration",
         "year": 2023,
+        "antivenom_ids": [
+          "ar-biol-pol"
+        ],
         "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
       },
       {
         "iso3": "GTM",
         "basis": "registration",
         "year": 2023,
+        "antivenom_ids": [
+          "ar-biol-ca"
+        ],
         "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
       },
       {
         "iso3": "NIC",
         "basis": "registration",
         "year": 2023,
+        "antivenom_ids": [
+          "ar-biol-clb"
+        ],
         "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
       },
       {
         "iso3": "PAN",
         "basis": "registration",
         "year": 2023,
+        "antivenom_ids": [
+          "ar-biol-clb"
+        ],
         "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
       },
       {
         "iso3": "HND",
         "basis": "registration",
         "year": 2023,
+        "antivenom_ids": [
+          "ar-biol-clb"
+        ],
         "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
       },
       {
         "iso3": "URY",
         "basis": "documented_supply",
         "year": 2018,
+        "antivenom_ids": [
+          "ar-biol-pol"
+        ],
         "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8915907"
       }
     ],
@@ -384,6 +417,7 @@
         "iso3": "BOL",
         "basis": "domestic",
         "year": 2019,
+        "antivenom_ids": null,
         "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067"
       }
     ],
@@ -425,6 +459,7 @@
         "iso3": "COL",
         "basis": "domestic",
         "year": 2026,
+        "antivenom_ids": null,
         "source_url": "https://www.edicionmedica.com.co/secciones/gestion/colombia-primer-pais-de-america-latina-en-implementar-protocolo-de-la-oms-contra-la-resistencia-antimicrobiana-7145"
       }
     ],
@@ -515,66 +550,107 @@
         "iso3": "CRI",
         "basis": "domestic",
         "year": 2025,
+        "antivenom_ids": null,
         "source_url": "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html"
       },
       {
         "iso3": "PAN",
         "basis": "documented_supply",
         "year": 2025,
+        "antivenom_ids": [
+          "cr-icp-poli",
+          "cr-icp-polilio",
+          "cr-icp-coral"
+        ],
         "source_url": "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html"
       },
       {
         "iso3": "HND",
         "basis": "documented_supply",
         "year": 2025,
+        "antivenom_ids": [
+          "cr-icp-poli",
+          "cr-icp-polilio",
+          "cr-icp-coral"
+        ],
         "source_url": "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html"
       },
       {
         "iso3": "GTM",
         "basis": "documented_supply",
         "year": 2025,
+        "antivenom_ids": [
+          "cr-icp-polilio"
+        ],
         "source_url": "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html"
       },
       {
         "iso3": "NIC",
         "basis": "documented_supply",
         "year": 2025,
+        "antivenom_ids": [
+          "cr-icp-poli",
+          "cr-icp-polilio",
+          "cr-icp-coral"
+        ],
         "source_url": "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html"
       },
       {
         "iso3": "SLV",
         "basis": "documented_supply",
         "year": 2025,
+        "antivenom_ids": [
+          "cr-icp-poli",
+          "cr-icp-polilio"
+        ],
         "source_url": "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html"
       },
       {
         "iso3": "PER",
         "basis": "documented_supply",
         "year": 2025,
+        "antivenom_ids": [
+          "cr-icp-polilio"
+        ],
         "source_url": "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html"
       },
       {
         "iso3": "ECU",
         "basis": "documented_supply",
         "year": 2025,
+        "antivenom_ids": [
+          "cr-icp-poli",
+          "cr-icp-polilio"
+        ],
         "source_url": "https://www.paho.org/sites/default/files/body-data/2025/06/15-modi-inspi_jocelyncalderon.pdf"
       },
       {
         "iso3": "BLZ",
         "basis": "documented_supply",
         "year": 2019,
+        "antivenom_ids": [
+          "cr-icp-poli",
+          "cr-icp-polilio"
+        ],
         "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067"
       },
       {
         "iso3": "LCA",
         "basis": "documented_supply",
         "year": 2019,
+        "antivenom_ids": [
+          "cr-icp-poli",
+          "cr-icp-polilio"
+        ],
         "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863067"
       },
       {
         "iso3": "COL",
         "basis": "documented_supply",
         "year": null,
+        "antivenom_ids": [
+          "cr-icp-polilio"
+        ],
         "source_url": "https://crhoy.com/ciencia/todo-sobre-el-suero-antiofidico-instituto-clodomiro-picado-explica-su-produccion-y-modo-de-accion/"
       }
     ],
@@ -590,7 +666,9 @@
       "https://www.paho.org/en/events/2nd-person-ordinary-meeting-latin-american-network-public-antivenom-manufacturing",
       "https://www.ucr.ac.cr/noticias/2025/5/27/para-el-instituto-clodomiro-picado-de-la-ucr-salvar-vidas-es-una-mision-que-jamas-se-detiene.html",
       "https://www.paho.org/sites/default/files/body-data/2025/06/15-modi-inspi_jocelyncalderon.pdf",
-      "https://crhoy.com/ciencia/todo-sobre-el-suero-antiofidico-instituto-clodomiro-picado-explica-su-produccion-y-modo-de-accion/"
+      "https://crhoy.com/ciencia/todo-sobre-el-suero-antiofidico-instituto-clodomiro-picado-explica-su-produccion-y-modo-de-accion/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6042683/",
+      "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
     ]
   },
   {
@@ -689,24 +767,34 @@
         "iso3": "MEX",
         "basis": "domestic",
         "year": 2023,
+        "antivenom_ids": null,
         "source_url": "https://services.arcgis.com/5T5nSi527N4F7luB/arcgis/rest/services/SNBPROD_Views/FeatureServer/6"
       },
       {
         "iso3": "USA",
         "basis": "registration",
         "year": 2026,
+        "antivenom_ids": [
+          "mx-silanes-anavip"
+        ],
         "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a16596a5-e87e-40c2-8e34-cea5839849c3"
       },
       {
         "iso3": "GUF",
         "basis": "documented_supply",
         "year": 2020,
+        "antivenom_ids": [
+          "mx-silanes-tri"
+        ],
         "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7589911/"
       },
       {
         "iso3": "CAN",
         "basis": "documented_supply",
         "year": 2025,
+        "antivenom_ids": [
+          "mx-silanes-antivipmyn"
+        ],
         "source_url": "https://cumming.ucalgary.ca/sites/default/files/teams/127/CPT%20Pearl%20Rattlesnake%20Antivenom.pdf"
       }
     ],
@@ -783,6 +871,7 @@
         "iso3": "PER",
         "basis": "domestic",
         "year": 2025,
+        "antivenom_ids": null,
         "source_url": "https://www.paho.org/sites/default/files/body-data/2025/06/17-modi-cnpb_noemisarmiento.pdf"
       }
     ],
@@ -825,6 +914,7 @@
         "iso3": "VEN",
         "basis": "domestic",
         "year": 2025,
+        "antivenom_ids": null,
         "source_url": "https://www.paho.org/sites/default/files/body-data/2025/06/18-modi-biotecfar_marianacepeda.pdf"
       }
     ],
@@ -869,12 +959,16 @@
         "iso3": "USA",
         "basis": "domestic",
         "year": 2026,
+        "antivenom_ids": null,
         "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77abd784-3387-420d-abdc-4fe97215d233"
       },
       {
         "iso3": "CAN",
         "basis": "documented_supply",
         "year": 2025,
+        "antivenom_ids": [
+          "us-btg-crofab"
+        ],
         "source_url": "https://cumming.ucalgary.ca/sites/default/files/teams/127/CPT%20Pearl%20Rattlesnake%20Antivenom.pdf"
       }
     ],
@@ -918,6 +1012,7 @@
         "iso3": "USA",
         "basis": "domestic",
         "year": 2022,
+        "antivenom_ids": null,
         "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d0f94b4-82ca-37c7-edb0-4f0702cf6c8d"
       }
     ],
@@ -959,6 +1054,9 @@
         "iso3": "MTQ",
         "basis": "documented_supply",
         "year": 2023,
+        "antivenom_ids": [
+          "gb-micropharm-bothrofav"
+        ],
         "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10976126"
       }
     ],

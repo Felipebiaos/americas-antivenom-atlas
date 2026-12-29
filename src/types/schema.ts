@@ -32,6 +32,8 @@ export interface SupplyLink {
   basis: SupplyBasis;
   /** Ano da evidência (não do início do fornecimento). */
   year: number | null;
+  /** Soros que as fontes nomeiam para esse destino; null quando nenhum é nomeado. */
+  antivenom_ids: string[] | null;
   source_url: string;
 }
 
